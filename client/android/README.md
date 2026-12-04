@@ -1,6 +1,6 @@
 # Android 组件下载接入
 
-这里同步组件下载、签名验证和资源安装所需的五个公共 Java 类，不包含 QuietTV 桌面界面或完整 Android 应用工程。代码来自已在 QuietTV 2.0.0 / 626 集成的实现；来源提交及逐文件摘要记录在 [source.json](source.json)。
+这里同步组件下载、签名验证和资源安装所需的五个公共 Java 类，不包含 QuietTV 桌面界面或完整 Android 应用工程。代码来自QuietTV 2.2.2；来源提交及逐文件摘要记录在 [source.json](source.json)。
 
 ## 下载行为
 
@@ -37,8 +37,6 @@ python3 scripts/validate_android_client.py --output output/android-client-check
 
 此命令在仓库根目录运行，需要 JDK 11 或以上。首次运行会从 Maven Central 获取固定版本的 JSON / Bouncy Castle 依赖并验证 SHA-256。它核对五个导出源文件与公钥摘要，编译不依赖 Android 平台的四个核心类；不代替宿主 Android 构建或电视端下载测试。
 
-同步前，宿主完成了 32 项本地专项测试、benchmark APK 构建及索尼同签名覆盖安装。专项测试覆盖断流切源、重启续传、服务器忽略 Range、错误范围/长度、签名和哈希失败、取消、非法重定向等。索尼真实网络中的各镜像、完整 ZIP 和跨重启续传由用户后续手动验收。
-
 ## 资源版本
 
-本次只同步接入源码和说明。`weather-v1.0.0` 的 ZIP、签名清单、公钥和附件校验文件保持原字节，无需为下载逻辑重新发布天气资源。
+Quiet TV 2.2.2 读取 `weather-v2.0.0` 目录。旧客户端继续读取原目录。新版通过 `updateAvailable` 提示已有资源的用户更新，下载动作仍由用户发起。安装过 1.0.0 的电视可以继续使用原资源，主程序提供旧包缺少的月面纹理。

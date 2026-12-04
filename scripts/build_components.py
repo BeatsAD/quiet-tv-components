@@ -22,7 +22,7 @@ def main():
     pack = sub.add_parser('pack')
     pack.add_argument('--kind', choices=('weather', 'tailscale'), required=True)
     pack.add_argument('--target', choices=('tv', 'phone'), required=True)
-    pack.add_argument('--version', default='1.0.0')
+    pack.add_argument('--version', default='2.0.0')
     pack.add_argument('--release', default='2.0.0')
     pack.add_argument('--release-tag', help='Independent GitHub Release tag; overrides --release')
     pack.add_argument('--core', type=Path)
@@ -36,7 +36,7 @@ def main():
     if args.action == 'pack':
         if not all(re.fullmatch(r'[0-9]+\.[0-9]+\.[0-9]+', v) for v in (args.version, args.release)):
             parser.error('Invalid version')
-        tag = args.release_tag or f'v{args.release}'
+        tag = args.release_tag or (f'weather-v{args.version}' if args.kind == 'weather' else f'v{args.release}')
         if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]{0,127}', tag) or '..' in tag or tag.endswith('.'):
             parser.error('Invalid release tag')
         if args.kind == 'weather':
@@ -44,6 +44,9 @@ def main():
                 parser.error('Weather resources belong to the TV')
             directory = ROOT / 'app/src/main/assets/weather-gpu'
             paths = sorted(p for p in directory.iterdir() if p.is_file() and not p.name.endswith('.glsl') and p.name != 'weather.json')
+            if args.version != '1.0.0':
+                paths.append(directory / 'moon/lroc.png')
+                paths.sort(key=lambda p: p.name)
         else:
             if args.core is None:
                 parser.error('--core is required')
