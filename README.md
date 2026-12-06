@@ -1,4 +1,4 @@
-# Quiet TV 动态天气组件
+# Quiet TV 天气壁纸组件
 
 本仓库包含 QuietTV 可选组件的资源、打包工具和 [Android 组件下载接入代码](client/android/README.md)。动态天气组件 2.0.0 使用独立 `weather-v2.0.0` 标签发布，主程序安装包继续在 `BeatsAD/quiet-tv` 管理。这里不包含桌面界面、完整主程序工程或 APK。
 
@@ -26,6 +26,21 @@ python3 scripts/build_components.py index --artifact output/weather/QuietTV_tv_w
 ## 许可
 
 工具源码遵循 [LICENSE](LICENSE)。天气材质来源及许可见 [材质声明](app/src/main/assets/licenses/quiet-weather-materials-CC0.txt) 与 [生成材料](scripts/weather-materials/README.md)。
+
+## 静态天气壁纸
+
+`weather-static` 是面向 Android 4.4 及以上电视的独立图包。高配电视仍可优先使用动态天气，动态渲染过载时可切换到已安装的静态图包。图包从 Quiet TV 主工程的 GLES 渲染器离线生成，静态帧使用 3840×2160 JPEG。电视按屏幕和可用内存降采样。
+
+在已装同源调试包的本地 GLES3 Android 模拟器上，从 Quiet TV 主仓库运行 `python3 scripts/export_static_weather.py --help`。把导出的 `frames` 目录传给打包脚本。
+
+```sh
+python3 scripts/build_components.py pack --kind weather-static --target tv --version 1.0.0 --static-frames <frames目录> --output output/weather-static-1.0.0
+python3 scripts/build_components.py index --artifact output/weather-static-1.0.0/QuietTV_tv_weather-static_1.0.0.json --revision 1001 --key <外部组件私钥路径> --output output/weather-static-1.0.0/QuietTV_components.json
+```
+
+`index.json` 的 `weatherMapping` 将天气键映射到 `groups`。各组提供 `dayDefault` 和分别用于日升、日落的太阳高度角锚点。日升和日落的最低锚点使用同一夜间帧，最高锚点使用同一日间帧。客户端验证索引里引用的图片都列在签名清单里。
+
+首版使用 `weather-static-v1.0.0` 标签。每个后续版本使用独立标签和 ZIP，签名清单提高修订号，并在发布审核后将同一份已签名清单提交到 `main` 的 `feeds/weather-static.json`。客户端从这个固定地址检查更新，旧标签及附件保留原样。动态天气的清单与发布独立维护。
 
 ## 旧版兼容
 
