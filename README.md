@@ -1,10 +1,10 @@
-# Quiet TV 动态天气组件
+# Quiet TV 天气壁纸组件
 
 本仓库包含 QuietTV 可选组件的资源、打包工具和 [Android 组件下载接入代码](client/android/README.md)。动态天气组件 2.0.0 使用独立 `weather-v2.0.0` 标签发布，主程序安装包继续在 `BeatsAD/quiet-tv` 管理。这里不包含桌面界面、完整主程序工程或 APK。
 
 ## 使用
 
-组件是天气渲染资源 ZIP，不能直接安装为 Android 应用。需要支持 hostApi1、内置此组件签名公钥并使用独立天气下载地址的 QuietTV 电视客户端。电视须满足 Android 5.0 / API21、GLES3 和非低内存设备条件，实际效果取决于设备 GPU 与固件。下载和校验完成后，用户再选择动态天气壁纸。
+组件是天气渲染资源 ZIP，不能直接安装为 Android 应用。需要支持 hostApi1、内置此组件签名公钥并使用独立天气下载地址的 QuietTV 电视客户端。动态天气须满足 Android 5.0 / API21、GLES3 和非低内存设备条件，实际效果取决于设备 GPU 与固件。下载和校验完成后，用户再选择动态天气壁纸。Android 4.4 及以上设备也可以使用[静态天气壁纸](#静态天气壁纸)。仓库中 `client/android` 是动态组件接入示例，静态图包的读取、轮播和渐变由支持该组件的 Quiet TV 主程序实现。
 
 ## 客户端下载
 
@@ -26,6 +26,23 @@ python3 scripts/build_components.py index --artifact output/weather/QuietTV_tv_w
 ## 许可
 
 工具源码遵循 [LICENSE](LICENSE)。天气材质来源及许可见 [材质声明](app/src/main/assets/licenses/quiet-weather-materials-CC0.txt) 与 [生成材料](scripts/weather-materials/README.md)。
+
+## 静态天气壁纸
+
+`weather-static` 是面向 Android 4.4 及以上电视的独立下载图包。1.1.0 按晴、多云、阴、雾、小雨、大雨、雷暴、小雪和大雪分为九组。每组提供清晨、两张白天、傍晚和夜间画面，共 45 张。图片由 AI 生成，原图为 1672 × 941，按图包规范以 3840 × 2160 JPEG 编码。
+
+动态渲染不可用时，在支持该图包的电视或手机扫码设置中选择“随天气变化”，确认“下载并使用”后由电视下载并自动启用。客户端按当地天气和太阳高度选择图片。白天同组图片每 30 分钟轮换。关闭昼夜变化时只使用白天图。用户取消或下载失败时保留原壁纸。
+
+准备包含 `index.json` 和全部 JPEG 的本地目录。输入图片不放进主程序 APK。打包脚本检查文件名、尺寸及索引版本，签名时校验现有组件公钥。
+
+```sh
+python3 scripts/build_components.py pack --kind weather-static --target tv --version 1.1.0 --static-frames <frames目录> --output output/weather-static-1.1.0
+python3 scripts/build_components.py index --artifact output/weather-static-1.1.0/QuietTV_tv_weather-static_1.1.0.json --revision 1002 --key <外部组件私钥路径> --output output/weather-static-1.1.0/QuietTV_components.json
+```
+
+`index.json` 的 `weatherMapping` 将天气键映射到 `groups`。各组的 `dayDefault` 指定白天主图，可选的 `dayAlternates` 列出同组其他白天图片。缺省时沿用单张白天图。`keyframes` 记录日升、日落各自的太阳高度锚点，两者共用最低处的夜间帧和最高处的白天主图。所有图片都须列入签名清单。
+
+首个公开版本拟使用 `weather-static-v1.1.0` 标签。审核通过后上传独立 ZIP 和签名清单，将同一份清单提交到 `main` 的 `feeds/weather-static.json`。后续更新使用新标签和更高的清单修订号，保留历史附件。静态图包与动态天气独立更新。
 
 ## 旧版兼容
 
