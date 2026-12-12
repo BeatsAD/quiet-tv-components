@@ -47,6 +47,12 @@ def static_weather_inputs(directory, version):
     if index['schema'] != 1 or index['packVersion'] != version:
         raise ValueError('Static weather index version mismatch')
     names = {group['dayDefault'] for group in index['groups'].values()}
+    for group in index['groups'].values():
+        alternatives = group.get('dayAlternates', [])
+        if (not isinstance(alternatives, list) or len(alternatives) > 15
+                or len(set(alternatives)) != len(alternatives) or group['dayDefault'] in alternatives):
+            raise ValueError('Invalid alternate daytime frames')
+        names.update(alternatives)
     names.update(frame['file'] for group in index['groups'].values() for frame in group['keyframes'])
     if not 1 <= len(names) <= 127 or index_file.stat().st_size > 65536:
         raise ValueError('Invalid static weather file count or index size')
