@@ -1,4 +1,23 @@
-# Quiet TV 天气壁纸与桌面素材
+# Quiet TV 在线服务组件
+
+[在线服务首页](https://beatsad.github.io/quiet-tv-components/) 提供电视桌面在线内容。应用安装包和软件升级仍由 [Quiet TV 主仓库](https://github.com/BeatsAD/quiet-tv) 管理。
+
+| 服务 | 维护入口 | 公开内容 |
+| --- | --- | --- |
+| 应用图标 | [图标库](icons/README.md) | [浏览与下载](https://beatsad.github.io/quiet-tv-components/icons/) |
+| 在线屏保 | [屏保库](screensavers/README.md) | [签名目录](screensavers/latest.signed.json) |
+| 每日电影 | [生成器](cinema/README.md) | [今日推荐](https://beatsad.github.io/quiet-tv-components/cinema/) |
+| 每日格言 | [格言库](quotes/README.md) | [日期接口](https://beatsad.github.io/quiet-tv-components/quotes/) |
+| 桌面离线素材 | [素材文件](media/) | [签名清单](feeds/desktop-media.json) |
+| 天气壁纸 | [静态壁纸清单](feeds/weather-static.json) | [组件下载](https://github.com/BeatsAD/quiet-tv-components/releases) |
+
+## 维护与兼容
+
+进入对应的子目录执行该服务的制作命令，按服务保留原签名公钥、内容版本和不可变文件名。不同服务的签名私钥、令牌及应用签名材料不得提交。电影数据保存在独立的 [cinema-data 分支](https://github.com/BeatsAD/quiet-tv-components/tree/cinema-data)，过渡期自动同步旧服务已签名的内容。其他服务随主分支更新。
+
+[站点工作流](.github/workflows/online.yml) 合并各目录后一次性部署，每次构建保留所有服务。单项验证失败不会替换上次成功发布的站点。原仓库和旧网址在过渡期继续提供旧版访问，不能直接移除。图标、影片资料及第三方资源的权利归属见各目录说明。
+
+## 天气组件
 
 本仓库包含 QuietTV 可选组件的资源、打包工具和 [Android 组件下载接入代码](client/android/README.md)。动态天气组件 2.0.0 使用独立 `weather-v2.0.0` 标签发布，主程序安装包继续在 `BeatsAD/quiet-tv` 管理。这里不包含桌面界面、完整主程序工程或 APK。
 

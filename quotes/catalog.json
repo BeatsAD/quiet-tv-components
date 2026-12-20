@@ -1,0 +1,1445 @@
+{
+  "sources": {
+    "lunyu": {
+      "author": "孔子及其弟子",
+      "work": "论语",
+      "url": "https://zh.wikisource.org/zh-hans/論語/全覽",
+      "rights": "古籍原文，公有领域"
+    },
+    "mengzi": {
+      "author": "孟子",
+      "work": "孟子",
+      "url": "https://zh.wikisource.org/zh-hans/孟子/全覽",
+      "rights": "古籍原文，公有领域"
+    },
+    "gu_xiang": {
+      "author": "鲁迅",
+      "work": "故乡",
+      "url": "https://zh.wikisource.org/zh-hans/故鄉",
+      "rights": "所列早年发表作品的原文，公有领域"
+    },
+    "cong_cong": {
+      "author": "朱自清",
+      "work": "匆匆",
+      "url": "https://zh.wikisource.org/zh-hans/匆匆",
+      "rights": "所列早年发表作品的原文，公有领域"
+    },
+    "bei_ying": {
+      "author": "朱自清",
+      "work": "背影",
+      "url": "https://zh.wikisource.org/zh-hans/背影",
+      "rights": "所列早年发表作品的原文，公有领域"
+    },
+    "jing_ye": {
+      "author": "梁启超",
+      "work": "敬业与乐业",
+      "url": "https://zh.wikisource.org/zh-hans/敬業與樂業",
+      "rights": "所列早年发表作品的原文，公有领域"
+    },
+    "wei_xue": {
+      "author": "梁启超",
+      "work": "为学与做人",
+      "url": "https://zh.wikisource.org/zh-hans/為學與做人",
+      "rights": "所列早年发表作品的原文，公有领域"
+    },
+    "shao_nian": {
+      "author": "梁启超",
+      "work": "少年中国说",
+      "url": "https://zh.wikisource.org/zh-hans/少年中國說",
+      "rights": "所列早年发表作品的原文，公有领域"
+    },
+    "zui_ku": {
+      "author": "梁启超",
+      "work": "最苦与最乐",
+      "url": "https://zh.wikisource.org/zh-hans/最苦與最樂",
+      "rights": "所列早年发表作品的原文，公有领域"
+    },
+    "shidi": {
+      "author": "梁启超",
+      "work": "论毅力",
+      "url": "https://zh.wikisource.org/zh-hans/新民說/第十五節",
+      "rights": "所列早年发表作品的原文，公有领域"
+    },
+    "hu": {
+      "author": "胡适",
+      "work": "文学改良刍议",
+      "url": "https://zh.wikisource.org/zh-hans/文學改良芻議",
+      "rights": "所列早年发表作品的原文，公有领域"
+    },
+    "contemporary_yolo": {
+      "author": "YOLO 人生",
+      "work": "关于",
+      "url": "https://www.yolo.blue/about/",
+      "rights": "CC BY 4.0，作者授权见原文版权说明"
+    },
+    "epictetus": {
+      "author": "爱比克泰德",
+      "work": "手册",
+      "url": "https://standardebooks.org/ebooks/epictetus/short-works/george-long/text/the-enchiridion",
+      "rights": "原著与乔治·朗旧英译（译者卒于 1879 年），公有领域"
+    },
+    "marcus": {
+      "author": "马可·奥勒留",
+      "work": "沉思录",
+      "url": "https://standardebooks.org/ebooks/marcus-aurelius/meditations/george-long/text/single-page",
+      "rights": "原著与乔治·朗旧英译（译者卒于 1879 年），公有领域"
+    },
+    "tagore": {
+      "author": "泰戈尔",
+      "work": "飞鸟集",
+      "url": "https://raw.githubusercontent.com/GITenberg/Stray-Birds_6524/master/6524.txt",
+      "rights": "1916 年由作者自行译成英文并出版，公有领域",
+      "edition": "Project Gutenberg eBook 6524"
+    },
+    "gibran": {
+      "author": "纪伯伦",
+      "work": "先知",
+      "url": "https://standardebooks.org/ebooks/kahlil-gibran/the-prophet/text/single-page",
+      "rights": "1923 年英文原著，公有领域"
+    },
+    "walden": {
+      "author": "梭罗",
+      "work": "瓦尔登湖",
+      "url": "https://standardebooks.org/ebooks/henry-david-thoreau/walden/text/single-page",
+      "rights": "1854 年英文原著，公有领域"
+    },
+    "zen": {
+      "author": "利奥·巴博塔",
+      "work": "放慢脚步",
+      "url": "https://zenhabits.net/slow/",
+      "rights": "作者将原创博文贡献至公有领域，见 https://zenhabits.net/uncopyright/"
+    },
+    "xunzi": {
+      "author": "荀子",
+      "work": "劝学",
+      "url": "https://zh.wikisource.org/zh-hans/荀子/勸學篇",
+      "rights": "古籍原文，公有领域"
+    },
+    "zhou_yi": {
+      "author": "佚名",
+      "work": "周易·乾",
+      "url": "https://zh.wikisource.org/zh-hans/周易/乾",
+      "rights": "古籍原文，公有领域"
+    },
+    "zhong_yong": {
+      "author": "佚名",
+      "work": "礼记·中庸",
+      "url": "https://zh.wikisource.org/zh-hans/禮記/中庸",
+      "rights": "古籍原文，公有领域"
+    },
+    "chuan_xi": {
+      "author": "王阳明",
+      "work": "传习录",
+      "url": "https://zh.wikisource.org/zh-hans/傳習錄/卷上",
+      "rights": "古籍原文，公有领域"
+    },
+    "re_feng": {
+      "author": "鲁迅",
+      "work": "热风·随感录四十一",
+      "url": "https://zh.wikisource.org/zh-hans/熱風/隨感錄/四十一",
+      "rights": "所列早年发表作品的原文，公有领域"
+    },
+    "qing_chun": {
+      "author": "李大钊",
+      "work": "青春",
+      "url": "https://zh.wikisource.org/zh-hans/青春_(李大釗)",
+      "rights": "所列早年发表作品的原文，公有领域"
+    },
+    "xin_li": {
+      "author": "孙中山",
+      "work": "心理建设·自序",
+      "url": "https://zh.wikisource.org/zh-hant/心理建設/自序",
+      "rights": "所列早年发表作品的原文，公有领域"
+    },
+    "emerson": {
+      "author": "爱默生",
+      "work": "自立",
+      "url": "https://raw.githubusercontent.com/GITenberg/Essays---First-Series_2944/master/2944.txt",
+      "rights": "1841 年英文原著，公有领域",
+      "edition": "Project Gutenberg eBook 2944，Essays, First Series"
+    },
+    "li_bai_xing_lu_nan": {
+      "author": "李白",
+      "work": "行路难·其一",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "rights": "古籍原文，公有领域",
+      "edition": "chinese-poetry《唐诗三百首》"
+    },
+    "du_fu_wang_yue": {
+      "author": "杜甫",
+      "work": "望岳",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "rights": "古籍原文，公有领域",
+      "edition": "chinese-poetry《唐诗三百首》"
+    },
+    "wang_zhi_huan_deng_lou": {
+      "author": "王之涣",
+      "work": "登鹳雀楼",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+      "rights": "古籍原文，公有领域",
+      "edition": "chinese-poetry《唐诗三百首》"
+    },
+    "liu_yu_xi_chou_le_tian": {
+      "author": "刘禹锡",
+      "work": "酬乐天扬州初逢席上见赠",
+      "url": "https://zh.wikisource.org/zh-hans/酬樂天揚州初逢席上見贈",
+      "rights": "古籍原文，公有领域",
+      "edition": "《全唐诗》卷360"
+    },
+    "seneca_letters": {
+      "author": "塞涅卡",
+      "work": "致卢基利乌斯书信",
+      "url": "https://github.com/vim-voom/Seneca/blob/master/en/Seneca-Epistulae_Morales-en-Gummere.md",
+      "rights": "原著与理查德·古默尔1917年版旧英译，公有领域",
+      "edition": "Loeb Classical Library 第1卷"
+    },
+    "luxun_talent": {
+      "author": "鲁迅",
+      "work": "未有天才之前",
+      "url": "https://github.com/Ac-heron/luxun/blob/master/%E5%85%A8%E9%9B%86/%E5%9D%9F/%E6%9C%AA%E6%9C%89%E5%A4%A9%E6%89%8D%E4%B9%8B%E5%89%8D.md",
+      "rights": "1924年刊载的鲁迅原文，公有领域",
+      "edition": "1924年刊载"
+    },
+    "luxun_road": {
+      "author": "鲁迅",
+      "work": "热风·生命的路",
+      "url": "https://github.com/Ac-heron/luxun/blob/master/%E5%85%A8%E9%9B%86/%E7%83%AD%E9%A3%8E/%E5%85%AD%E5%8D%81%E5%85%AD%E7%94%9F%E5%91%BD%E7%9A%84%E8%B7%AF.md",
+      "rights": "1919年刊载的鲁迅原文，公有领域",
+      "edition": "1919年刊载"
+    },
+    "luxun_look": {
+      "author": "鲁迅",
+      "work": "论睁了眼看",
+      "url": "https://github.com/Ac-heron/luxun/blob/master/%E5%85%A8%E9%9B%86/%E5%9D%9F/%E8%AE%BA%E7%9D%81%E4%BA%86%E7%9C%BC%E7%9C%8B.md",
+      "rights": "1925年刊载的鲁迅原文，公有领域",
+      "edition": "1925年刊载"
+    },
+    "helen_keller_story": {
+      "author": "海伦·凯勒",
+      "work": "我的生活",
+      "url": "https://github.com/standardebooks/helen-keller_the-story-of-my-life",
+      "rights": "1903年英文原著，公有领域。Standard Ebooks 编辑贡献采用 CC0 1.0",
+      "edition": "Standard Ebooks 作者自述部分"
+    },
+    "benjamin_franklin_autobio": {
+      "author": "本杰明·富兰克林",
+      "work": "富兰克林自传",
+      "url": "https://github.com/standardebooks/benjamin-franklin_the-autobiography-of-benjamin-franklin/blob/master/src/epub/text/chapter-9.xhtml",
+      "rights": "18世纪英文原稿，公有领域。Standard Ebooks 编辑贡献采用 CC0 1.0",
+      "edition": "Standard Ebooks 第9章"
+    },
+    "qu_yuan_li_sao": {
+      "author": "屈原",
+      "work": "离骚",
+      "url": "https://zh.wikisource.org/zh-hans/離騷",
+      "edition": "《楚辞》所收《离骚》",
+      "rights": "古籍原文，公有领域"
+    },
+    "aristotle_ethics": {
+      "author": "亚里士多德",
+      "work": "尼各马可伦理学",
+      "url": "https://www.gutenberg.org/files/8438/8438-h/8438-h.htm",
+      "edition": "D. P. Chase 英译，1847年初版，Project Gutenberg eBook 8438",
+      "rights": "古希腊原文及1847年 Chase 英译均属公有领域",
+      "rightsUrl": "https://en.wikisource.org/wiki/Nicomachean_Ethics_(Chase)"
+    },
+    "li_da_zhao_jin": {
+      "author": "李大钊",
+      "work": "今",
+      "url": "https://zh.wikisource.org/zh-hant/%E3%80%8C%E4%BB%8A%E3%80%8D",
+      "edition": "1918年4月15日文本",
+      "rights": "早期发表原文，作者1927年去世，公有领域"
+    },
+    "frederick_douglass_emancipation": {
+      "author": "弗雷德里克·道格拉斯",
+      "work": "西印度群岛的解放",
+      "url": "https://www.nps.gov/frdo/learn/historyculture/thoughts-for-all-time.htm",
+      "edition": "1857年演讲及同年印行的 Two Speeches by Frederick Douglass",
+      "rights": "1857年刊印的英文演讲原文，公有领域",
+      "rightsUrl": "https://www.loc.gov/resource/mss11879.21039/"
+    },
+    "lu_you_du_shu": {
+      "author": "陆游",
+      "work": "冬夜读书示子聿",
+      "url": "https://zh.wikisource.org/zh-hans/冬夜讀書示子聿",
+      "edition": "含“古人学问无遗力”一首",
+      "rights": "古籍原文，公有领域"
+    },
+    "plutarch_listening": {
+      "author": "普鲁塔克",
+      "work": "论如何听讲",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_auditu%2A.html#48C",
+      "edition": "《道德论集》卷一，F. C. Babbitt 1927年 Loeb 英译",
+      "rights": "古希腊原文及1927年 Babbitt 英译均属公有领域",
+      "rightsUrl": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_auditu%2A.html"
+    },
+    "tao_xing_zhi_xing": {
+      "author": "陶行知",
+      "work": "行是知之始",
+      "url": "https://millionbook.net/mj/t/taoxingzhi/000/005.htm",
+      "edition": "1927年6月3日作，《乡教丛讯》1928年1月15日第2卷第1期刊载首段",
+      "rights": "1928年刊本所载原文，作者1946年去世，公有领域",
+      "rightsUrl": "https://meikai.repo.nii.ac.jp/record/2000337/files/25-5.pdf"
+    },
+    "charlotte_bronte_jane_eyre": {
+      "author": "夏洛蒂·勃朗特",
+      "work": "简·爱",
+      "url": "https://en.wikisource.org/wiki/Jane_Eyre_(1st_edition)/Volume_2/Chapter_8",
+      "edition": "1847年英文初版，第二卷第八章",
+      "rights": "1847年英文原著，公有领域"
+    },
+    "zheng_xie_zhu_shi": {
+      "author": "郑燮",
+      "work": "竹石",
+      "url": "https://m.ccdi.gov.cn/content/e8/1c/3010.html",
+      "edition": "郑板桥题画诗《竹石》",
+      "rights": "清代题画诗原文，公有领域"
+    },
+    "aesop_tortoise_hare": {
+      "author": "伊索寓言",
+      "work": "龟兔赛跑",
+      "url": "https://www.loc.gov/static/collections/childrens-book-selections/articles-and-essays/aesop/025.html",
+      "edition": "Rand McNally 1919年版 The Æsop for Children",
+      "rights": "采用1919年版的英文篇末寓意，公有领域",
+      "rightsUrl": "https://tile.loc.gov/storage-services/service/gdc/gdclccn/19/01/40/83/19014083/19014083.pdf"
+    },
+    "hu_shi_qi_lu": {
+      "author": "胡适",
+      "work": "我的歧路",
+      "url": "https://zh.wikisource.org/zh-hant/我的歧路",
+      "edition": "《努力周报》第7期，1922年6月18日",
+      "rights": "1922年刊载原文，作者1962年去世，公有领域"
+    },
+    "franklin_roosevelt_inaugural": {
+      "author": "富兰克林·罗斯福",
+      "work": "第一次就职演说",
+      "url": "https://www.archives.gov/education/lessons/fdr-inaugural",
+      "edition": "1933年3月4日官方演说，美国国家档案馆档号 197333",
+      "rights": "美国总统履行职务时发表的演说原文，按美国政府作品公有领域使用（17 U.S.C. §105）",
+      "rightsUrl": "https://www.law.cornell.edu/uscode/text/17/105"
+    }
+  },
+  "quotes": [
+    {
+      "id": "lunyu-001",
+      "category": "中国古代",
+      "source": "lunyu",
+      "text": "知之者不如好之者，好之者不如乐之者。",
+      "original": "知之者不如好之者，好之者不如乐之者。"
+    },
+    {
+      "id": "zhou_yi-121",
+      "category": "中国古代",
+      "source": "zhou_yi",
+      "text": "天行健，君子以自强不息。",
+      "original": "天行健，君子以自强不息。"
+    },
+    {
+      "id": "xunzi-124",
+      "category": "中国古代",
+      "source": "xunzi",
+      "text": "锲而舍之，朽木不折；锲而不舍，金石可镂。",
+      "original": "锲而舍之，朽木不折；锲而不舍，金石可镂。"
+    },
+    {
+      "id": "lunyu-004",
+      "category": "中国古代",
+      "source": "lunyu",
+      "text": "学而不思则罔，思而不学则殆。",
+      "original": "学而不思则罔，思而不学则殆。"
+    },
+    {
+      "id": "lunyu-005",
+      "category": "中国古代",
+      "source": "lunyu",
+      "text": "见贤思齐焉，见不贤而内自省也。",
+      "original": "见贤思齐焉，见不贤而内自省也。"
+    },
+    {
+      "id": "lunyu-002",
+      "category": "中国古代",
+      "source": "lunyu",
+      "text": "学而时习之，不亦说乎？",
+      "original": "学而时习之，不亦说乎？"
+    },
+    {
+      "id": "xunzi-122",
+      "category": "中国古代",
+      "source": "xunzi",
+      "text": "骐骥一跃，不能十步；驽马十驾，功在不舍。",
+      "original": "骐骥一跃，不能十步；驽马十驾，功在不舍。"
+    },
+    {
+      "id": "chuan_xi-123",
+      "category": "中国古代",
+      "source": "chuan_xi",
+      "text": "知者行之始，行者知之成。",
+      "original": "知者行之始，行者知之成。"
+    },
+    {
+      "id": "lunyu-009",
+      "category": "中国古代",
+      "source": "lunyu",
+      "text": "君子求诸己，小人求诸人。",
+      "original": "君子求诸己，小人求诸人。"
+    },
+    {
+      "id": "lunyu-010",
+      "category": "中国古代",
+      "source": "lunyu",
+      "text": "工欲善其事，必先利其器。",
+      "original": "工欲善其事，必先利其器。"
+    },
+    {
+      "id": "lunyu-003",
+      "category": "中国古代",
+      "source": "lunyu",
+      "text": "温故而知新，可以为师矣。",
+      "original": "温故而知新，可以为师矣。"
+    },
+    {
+      "id": "lunyu-012",
+      "category": "中国古代",
+      "source": "lunyu",
+      "text": "过而不改，是谓过矣。",
+      "original": "过而不改，是谓过矣。"
+    },
+    {
+      "id": "lunyu-013",
+      "category": "中国古代",
+      "source": "lunyu",
+      "text": "岁寒，然后知松柏之后凋也。",
+      "original": "岁寒，然后知松柏之后凋也。"
+    },
+    {
+      "id": "lunyu-014",
+      "category": "中国古代",
+      "source": "lunyu",
+      "text": "三军可夺帅也，匹夫不可夺志也。",
+      "original": "三军可夺帅也，匹夫不可夺志也。"
+    },
+    {
+      "id": "lunyu-015",
+      "category": "中国古代",
+      "source": "lunyu",
+      "text": "知者不惑，仁者不忧，勇者不惧。",
+      "original": "知者不惑，仁者不忧，勇者不惧。"
+    },
+    {
+      "id": "zhong_yong-125",
+      "category": "中国古代",
+      "source": "zhong_yong",
+      "text": "博学之，审问之，慎思之，明辨之，笃行之。",
+      "original": "博学之，审问之，慎思之，明辨之，笃行之。"
+    },
+    {
+      "id": "chuan_xi-126",
+      "category": "中国古代",
+      "source": "chuan_xi",
+      "text": "人须在事上磨，方立得住，方能静亦定，动亦定。",
+      "original": "人须在事上磨，方立得住，方能静亦定，动亦定。"
+    },
+    {
+      "id": "xunzi-127",
+      "category": "中国古代",
+      "source": "xunzi",
+      "text": "青，取之于蓝而青于蓝；冰，水为之而寒于水。",
+      "original": "青，取之于蓝而青于蓝；冰，水为之而寒于水。"
+    },
+    {
+      "id": "mengzi-019",
+      "category": "中国古代",
+      "source": "mengzi",
+      "text": "尽信书，则不如无书。",
+      "original": "尽信书，则不如无书。"
+    },
+    {
+      "id": "mengzi-020",
+      "category": "中国古代",
+      "source": "mengzi",
+      "text": "人皆可以为尧舜。",
+      "original": "人皆可以为尧舜。"
+    },
+    {
+      "id": "zhong_yong-128",
+      "category": "中国古代",
+      "source": "zhong_yong",
+      "text": "凡事豫则立，不豫则废。",
+      "original": "凡事豫则立，不豫则废。"
+    },
+    {
+      "id": "lunyu-129",
+      "category": "中国古代",
+      "source": "lunyu",
+      "text": "博学而笃志，切问而近思，仁在其中矣。",
+      "original": "博学而笃志，切问而近思，仁在其中矣。"
+    },
+    {
+      "id": "mengzi-023",
+      "category": "中国古代",
+      "source": "mengzi",
+      "text": "仰不愧于天，俯不怍于人。",
+      "original": "仰不愧于天，俯不怍于人。"
+    },
+    {
+      "id": "mengzi-024",
+      "category": "中国古代",
+      "source": "mengzi",
+      "text": "穷则独善其身，达则兼善天下。",
+      "original": "穷则独善其身，达则兼善天下。"
+    },
+    {
+      "id": "mengzi-025",
+      "category": "中国古代",
+      "source": "mengzi",
+      "text": "富贵不能淫，贫贱不能移，威武不能屈。",
+      "original": "富贵不能淫，贫贱不能移，威武不能屈。"
+    },
+    {
+      "id": "mengzi-026",
+      "category": "中国古代",
+      "source": "mengzi",
+      "text": "生于忧患而死于安乐也。",
+      "original": "生于忧患而死于安乐也。"
+    },
+    {
+      "id": "chuan_xi-130",
+      "category": "中国古代",
+      "source": "chuan_xi",
+      "text": "立志用功，如种树然。",
+      "original": "立志用功，如种树然。"
+    },
+    {
+      "id": "mengzi-028",
+      "category": "中国古代",
+      "source": "mengzi",
+      "text": "自反而缩，虽千万人，吾往矣。",
+      "original": "自反而缩，虽千万人，吾往矣。"
+    },
+    {
+      "id": "re_feng-133",
+      "category": "中国近现代",
+      "source": "re_feng",
+      "text": "有一分热，发一分光。",
+      "original": "有一分热，发一分光。"
+    },
+    {
+      "id": "gu_xiang-030",
+      "category": "中国近现代",
+      "source": "gu_xiang",
+      "text": "希望是本无所谓有，无所谓无的。",
+      "original": "希望是本无所谓有，无所谓无的。"
+    },
+    {
+      "id": "re_feng-132",
+      "category": "中国近现代",
+      "source": "re_feng",
+      "text": "能做事的做事，能发声的发声。",
+      "original": "能做事的做事，能发声的发声。"
+    },
+    {
+      "id": "gu_xiang-029",
+      "category": "中国近现代",
+      "source": "gu_xiang",
+      "text": "其实地上本没有路；走的人多了，也便成了路。",
+      "original": "其实地上本没有路；走的人多了，也便成了路。"
+    },
+    {
+      "id": "qing_chun-134",
+      "category": "中国近现代",
+      "source": "qing_chun",
+      "text": "本其理性，加以努力，进前而勿顾后，背黑暗而向光明。",
+      "original": "本其理性，加以努力，进前而勿顾后，背黑暗而向光明。"
+    },
+    {
+      "id": "xin_li-135",
+      "category": "中国近现代",
+      "source": "xin_li",
+      "text": "吾心信其可行，则移山填海之难，终有成功之日。",
+      "original": "吾心信其可行，則移山填海之難，終有成功之日；"
+    },
+    {
+      "id": "shidi-136",
+      "category": "中国近现代",
+      "source": "shidi",
+      "text": "其事愈大者，其遇挫愈多，其不退也愈难。",
+      "original": "其事愈大者，其遇挫愈多，其不退也愈難。"
+    },
+    {
+      "id": "cong_cong-137",
+      "category": "中国近现代",
+      "source": "cong_cong",
+      "text": "为什么偏要白白走这一遭啊？",
+      "original": "为什么偏要白白走这一遭啊？"
+    },
+    {
+      "id": "bei_ying-037",
+      "category": "中国近现代",
+      "source": "bei_ying",
+      "text": "事已如此，不必难过，好在天无绝人之路！",
+      "original": "事已如此，不必难过，好在天无绝人之路！"
+    },
+    {
+      "id": "jing_ye-038",
+      "category": "中国近现代",
+      "source": "jing_ye",
+      "text": "凡做一件事，便忠于一件事。",
+      "original": "凡做一件事，便忠于一件事。"
+    },
+    {
+      "id": "jing_ye-138",
+      "category": "中国近现代",
+      "source": "jing_ye",
+      "text": "每一职业之成就，离不了奋斗。",
+      "original": "每一职业之成就，离不了奋斗。"
+    },
+    {
+      "id": "jing_ye-040",
+      "category": "中国近现代",
+      "source": "jing_ye",
+      "text": "从劳苦中找出快乐来。",
+      "original": "从劳苦中找出快乐来。"
+    },
+    {
+      "id": "jing_ye-041",
+      "category": "中国近现代",
+      "source": "jing_ye",
+      "text": "只要你肯继续做下去，趣味自然会发生。",
+      "original": "只要你肯继续做下去，趣味自然会发生。"
+    },
+    {
+      "id": "jing_ye-042",
+      "category": "中国近现代",
+      "source": "jing_ye",
+      "text": "一步一步地奋斗前去，从刻苦中将快乐的分量加增。",
+      "original": "一步一步地奋斗前去，从刻苦中将快乐的分量加增。"
+    },
+    {
+      "id": "jing_ye-043",
+      "category": "中国近现代",
+      "source": "jing_ye",
+      "text": "敬业即是责任心，乐业即是趣味。",
+      "original": "敬业即是责任心，乐业即是趣味。"
+    },
+    {
+      "id": "wei_xue-044",
+      "category": "中国近现代",
+      "source": "wei_xue",
+      "text": "最要紧的是养成我们的判断力。",
+      "original": "最要紧的是养成我们的判断力。"
+    },
+    {
+      "id": "wei_xue-139",
+      "category": "中国近现代",
+      "source": "wei_xue",
+      "text": "自己只要肯奋斗，终能恢复自由。",
+      "original": "自己只要肯奋斗，终能恢复自由。"
+    },
+    {
+      "id": "wei_xue-046",
+      "category": "中国近现代",
+      "source": "wei_xue",
+      "text": "一个人要保持勇气，须要从一切行为可以公开做起。",
+      "original": "一个人要保持勇气，须要从一切行为可以公开做起。"
+    },
+    {
+      "id": "shidi-047",
+      "category": "中国近现代",
+      "source": "shidi",
+      "text": "有毅力者成，反是者败。",
+      "original": "有毅力者成，反是者敗"
+    },
+    {
+      "id": "shidi-048",
+      "category": "中国近现代",
+      "source": "shidi",
+      "text": "小逆之后必有小顺，大逆之后必有大顺。",
+      "original": "小逆之後必有小順，大逆之後必有大順"
+    },
+    {
+      "id": "shidi-049",
+      "category": "中国近现代",
+      "source": "shidi",
+      "text": "真有毅力者，惟怀久远之希望，而不计目前之成败。",
+      "original": "真有毅力者，惟懷久遠之希望，而不計目前之成敗"
+    },
+    {
+      "id": "zui_ku-140",
+      "category": "中国近现代",
+      "source": "zui_ku",
+      "text": "快乐之权，操之在己。",
+      "original": "快乐之权，操之在己。"
+    },
+    {
+      "id": "hu-051",
+      "category": "中国近现代",
+      "source": "hu",
+      "text": "不摹仿古人。",
+      "original": "不摹仿古人。"
+    },
+    {
+      "id": "shidi-141",
+      "category": "中国近现代",
+      "source": "shidi",
+      "text": "盘根错节之既经，而遂有应刃而解之一日。",
+      "original": "盤根錯節之既經，而遂有應刃而解之一日。"
+    },
+    {
+      "id": "contemporary_yolo-053",
+      "category": "中国近现代",
+      "source": "contemporary_yolo",
+      "text": "人生只有一次，不虚度光阴。",
+      "original": "人生只有一次，不虚度光阴，与大家共勉。",
+      "displayRights": "CC BY 4.0（摘录，调整句末标点）"
+    },
+    {
+      "id": "marcus-143",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "路上的阻碍，也能帮助我们走完这条路。",
+      "original": "that which is an obstacle on the road helps us on this road.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "epictetus-055",
+      "category": "外国古典",
+      "source": "epictetus",
+      "text": "着手做一件事前，先想清楚它是怎样一件事。",
+      "original": "When you are going to take in hand any act, remind yourself what kind of an act it is.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "epictetus-056",
+      "category": "外国古典",
+      "source": "epictetus",
+      "text": "扰乱人心的不是事情本身，而是我们对事情的看法。",
+      "original": "Men are disturbed not by the things which happen, but by the opinions about the things",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "epictetus-054",
+      "category": "外国古典",
+      "source": "epictetus",
+      "text": "有些事由我们掌握，有些事不由我们掌握。",
+      "original": "Of things some are in our power, and others are not.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "epictetus-058",
+      "category": "外国古典",
+      "source": "epictetus",
+      "text": "事事未必合心意，顺其本来面目，日子便会安宁。",
+      "original": "Seek not that the things which happen should happen as you wish; but wish the things which happen to be as they are, and you will have a tranquil flow of life.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "epictetus-059",
+      "category": "外国古典",
+      "source": "epictetus",
+      "text": "疾病可以妨碍身体，未必能妨碍意志。",
+      "original": "Disease is an impediment to the body, but not to the will, unless the will itself chooses.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "epictetus-060",
+      "category": "外国古典",
+      "source": "epictetus",
+      "text": "遇到一件事，先问自己，有什么能力可以应对它。",
+      "original": "On the occasion of every accident (event) that befalls you, remember to turn to yourself and inquire what power you have for turning it to use.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-144",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "自己做起来很难的事，只要人能做到，就相信自己也能做到。",
+      "original": "If a thing is difficult to be accomplished by thyself, do not think that it is impossible for man: but if anything is possible for man and conformable to his nature, think that this can be attained by thyself too.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-145",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "眼前的一切，都像是未来事物的种子。",
+      "original": "For everything that exists is in a manner the seed of that which will be.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "epictetus-063",
+      "category": "外国古典",
+      "source": "epictetus",
+      "text": "每次行动之前，想想它的起因和后果，然后再做。",
+      "original": "In every act observe the things which come first, and those which follow it; and so proceed to the act.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "epictetus-064",
+      "category": "外国古典",
+      "source": "epictetus",
+      "text": "独处和见人时，都守住自己定下的处事方式。",
+      "original": "Immediately prescribe some character and some form to yourself, which you shall observe both when you are alone and when you meet with men.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-146",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "把手头的事做得认真、有力、从容，别让旁的事分了心。",
+      "original": "If thou workest at that which is before thee, following right reason seriously, vigorously, calmly, without allowing anything else to distract thee",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-147",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "每天都像最后一天那样过，从容、勤勉、真诚。",
+      "original": "in passing every day as the last, and in being neither violently excited nor torpid nor playing the hypocrite",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "epictetus-067",
+      "category": "外国古典",
+      "source": "epictetus",
+      "text": "想要有所进步，就容许别人以为你并不懂。",
+      "original": "If you would improve, submit to be considered without sense and foolish with respect to externals.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-148",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "一早不想起身时，想想今天还有身为人该做的事。",
+      "original": "In the morning when thou risest unwillingly, let this thought be present⁠—I am rising to the work of a human being.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-069",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "让事物发生变化，并不是什么坏事。",
+      "original": "It is no evil for things to undergo change",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-070",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "像海岬一样站稳，任凭海浪拍打，直到四周重归平静。",
+      "original": "Be like the promontory against which the waves continually break, but it stands firm and tames the fury of the water around it.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-071",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "往内心看。",
+      "original": "Look within.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-072",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "别变成伤害你的人，这就是最好的回击。",
+      "original": "The best way of avenging thyself is not to become like the wrong doer.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-073",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "尽自己的本分，其他的事不必烦扰。",
+      "original": "I do my duty: other things trouble me not",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-074",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "适应你的际遇，也真心爱与你同路的人。",
+      "original": "Adapt thyself to the things with which thy lot has been cast: and the men among whom thou hast received thy portion, love them, but do it truly, sincerely.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-149",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "外界打乱了你的节奏，就尽快找回自己的步调。",
+      "original": "quickly return to thyself and do not continue out of tune longer than the compulsion lasts",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-076",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "专心听别人说话，也尽量站到说话人的角度。",
+      "original": "Accustom thyself to attend carefully to what is said by another, and as much as it is possible, be in the speaker’s mind.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-150",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "生活更像摔跤而非跳舞，功夫在于站稳，接住出其不意的挑战。",
+      "original": "The art of life is more like the wrestler’s art than the dancer’s, in respect of this, that it should stand ready and firm to meet onsets which are sudden and unexpected.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-078",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "安静地回到内心，做正当的事，心便安定。",
+      "original": "Retire into thyself. The rational principle which rules has this nature, that it is content with itself when it does what is just, and so secures tranquility.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-151",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "把正在做的事做好，朴实而庄重。",
+      "original": "to do what thou hast in hand with perfect and simple dignity",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-152",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "能有尊严地承受变故，本身就是一种幸运。",
+      "original": "to bear it nobly is good fortune.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-081",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "让我们烦扰的，常是我们自己的看法。",
+      "original": "but it is our own opinions which disturb us",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-082",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "眼前的一切，都很快会变化。",
+      "original": "All existing things soon change",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "marcus-083",
+      "category": "外国古典",
+      "source": "marcus",
+      "text": "没有人能阻止你按自己的理性行事。",
+      "original": "No man will hinder thee from living according to the reason of thy own nature",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "emerson-153",
+      "category": "外国近现代",
+      "source": "emerson",
+      "text": "相信自己，每颗心都会随这根坚韧的弦共鸣。",
+      "original": "Trust thyself: every heart vibrates to that iron string.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "tagore-085",
+      "category": "外国近现代",
+      "source": "tagore",
+      "text": "如果为错过太阳而流泪，你也会错过群星。",
+      "original": "If you shed tears when you miss the sun, you also miss the stars.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "emerson-154",
+      "category": "外国近现代",
+      "source": "emerson",
+      "text": "踏实做好自己的事，你会因此变得更强。",
+      "original": "Do your work, and you shall reinforce yourself.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "emerson-155",
+      "category": "外国近现代",
+      "source": "emerson",
+      "text": "坚持做自己，不要模仿别人。",
+      "original": "Insist on yourself; never imitate.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "emerson-156",
+      "category": "外国近现代",
+      "source": "emerson",
+      "text": "全心做事、尽了全力，心里就会踏实而欣悦。",
+      "original": "A man is relieved and gay when he has put his heart into his work and done his best",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "emerson-157",
+      "category": "外国近现代",
+      "source": "emerson",
+      "text": "我在意的是自己该做什么，而非别人怎么想。",
+      "original": "What I must do is all that concerns me, not what the people think.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "emerson-158",
+      "category": "外国近现代",
+      "source": "emerson",
+      "text": "只有你知道自己能做什么，而试过之前，连你自己也不知道。",
+      "original": "none but he knows what that is which he can do, nor does he know until he has tried.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "tagore-159",
+      "category": "外国近现代",
+      "source": "tagore",
+      "text": "深埋地下的根，让枝头结满果实，从不索取回报。",
+      "original": "The roots below the earth claim no rewards for making the branches fruitful.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "tagore-092",
+      "category": "外国近现代",
+      "source": "tagore",
+      "text": "休息之于工作，正如眼睑之于双眼。",
+      "original": "Rest belongs to the work as the eyelids to the eyes.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "tagore-093",
+      "category": "外国近现代",
+      "source": "tagore",
+      "text": "人生来是个孩子，他的力量在于成长。",
+      "original": "Man is a born child, his power is the power of growth.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "tagore-160",
+      "category": "外国近现代",
+      "source": "tagore",
+      "text": "世界以苦痛亲吻我的灵魂，要我用歌声回应。",
+      "original": "The world has kissed my soul with its pain, asking for its return in songs.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "tagore-095",
+      "category": "外国近现代",
+      "source": "tagore",
+      "text": "世界的需要给生命以财富，爱的需要给生命以价值。",
+      "original": "Life finds its wealth by the claims of the world, and its worth by the claims of love.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "gibran-096",
+      "category": "外国近现代",
+      "source": "gibran",
+      "text": "工作是看得见的爱。",
+      "original": "Work is love made visible.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "gibran-161",
+      "category": "外国近现代",
+      "source": "gibran",
+      "text": "昨天是今天的回忆，明天是今天的梦想。",
+      "original": "yesterday is but today’s memory and tomorrow is today’s dream.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "gibran-162",
+      "category": "外国近现代",
+      "source": "gibran",
+      "text": "把全部的自己投入每天的生活。",
+      "original": "Your daily life is your temple and your religion. Whenever you enter into it take with you your all.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "gibran-099",
+      "category": "外国近现代",
+      "source": "gibran",
+      "text": "生命不会倒行，也不会停留在昨天。",
+      "original": "For life goes not backward nor tarries with yesterday.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "gibran-100",
+      "category": "外国近现代",
+      "source": "gibran",
+      "text": "舍出自己的一部分，才是真正的给予。",
+      "original": "It is when you give of yourself that you truly give.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "gibran-101",
+      "category": "外国近现代",
+      "source": "gibran",
+      "text": "有人快乐地给予，这份快乐就是他们的回报。",
+      "original": "There are those who give with joy, and that joy is their reward.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "gibran-102",
+      "category": "外国近现代",
+      "source": "gibran",
+      "text": "带着柔情播种，带着喜悦收获。",
+      "original": "It is to sow seeds with tenderness and reap the harvest with joy",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "gibran-103",
+      "category": "外国近现代",
+      "source": "gibran",
+      "text": "你的喜悦是摘下面具的忧伤。",
+      "original": "Your joy is your sorrow unmasked.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "gibran-163",
+      "category": "外国近现代",
+      "source": "gibran",
+      "text": "悲伤在心里刻得越深，心就越能容纳喜悦。",
+      "original": "The deeper that sorrow carves into your being, the more joy you can contain.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "gibran-105",
+      "category": "外国近现代",
+      "source": "gibran",
+      "text": "饮过静默之河的水，才会真正歌唱。",
+      "original": "Only when you drink from the river of silence shall you indeed sing.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "walden-106",
+      "category": "外国近现代",
+      "source": "walden",
+      "text": "每天早晨，都是一个欢快的邀请，邀我过得像自然一样简单。",
+      "original": "Every morning was a cheerful invitation to make my life of equal simplicity",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "walden-107",
+      "category": "外国近现代",
+      "source": "walden",
+      "text": "我到树林里去，因为想清醒而有意地生活。",
+      "original": "I went to the woods because I wished to live deliberately",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "walden-164",
+      "category": "外国近现代",
+      "source": "walden",
+      "text": "把生活过简单一些，再简单一些。",
+      "original": "Simplify, simplify.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "walden-165",
+      "category": "外国近现代",
+      "source": "walden",
+      "text": "唯有我们醒着迎接的那一天，才真正破晓。",
+      "original": "Only that day dawns to which we are awake.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "walden-110",
+      "category": "外国近现代",
+      "source": "walden",
+      "text": "迎着梦想的方向自信地走，会遇到日常所不曾料想的成功。",
+      "original": "if one advances confidently in the direction of his dreams, and endeavors to live the life which he has imagined, he will meet with a success unexpected in common hours.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "walden-166",
+      "category": "外国近现代",
+      "source": "walden",
+      "text": "我想把日子过得深切，品尽生活的滋味。",
+      "original": "I wanted to live deep and suck out all the marrow of life",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "walden-112",
+      "category": "外国近现代",
+      "source": "walden",
+      "text": "清醒，就是活着。",
+      "original": "To be awake is to be alive.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "zen-113",
+      "category": "外国近现代",
+      "source": "zen",
+      "text": "放慢一点，我们可能会重新喜欢上正在做的事。",
+      "original": "slowing down can have us falling in love with anything if we let it.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "xunzi-131",
+      "category": "中国古代",
+      "source": "xunzi",
+      "text": "学不可以已。",
+      "original": "学不可以已。"
+    },
+    {
+      "id": "mengzi-115",
+      "category": "中国古代",
+      "source": "mengzi",
+      "text": "我善养吾浩然之气。",
+      "original": "我善养吾浩然之气。"
+    },
+    {
+      "id": "shao_nian-116",
+      "category": "中国近现代",
+      "source": "shao_nian",
+      "text": "红日初升，其道大光。",
+      "original": "红日初升，其道大光。"
+    },
+    {
+      "id": "shao_nian-117",
+      "category": "中国近现代",
+      "source": "shao_nian",
+      "text": "前途似海，来日方长。",
+      "original": "前途似海，来日方长。"
+    },
+    {
+      "id": "zui_ku-142",
+      "category": "中国近现代",
+      "source": "zui_ku",
+      "text": "处处尽责任，便处处快乐；时时尽责任，便时时快乐。",
+      "original": "处处尽责任，便处处快乐；时时尽责任，便时时快乐。"
+    },
+    {
+      "id": "zui_ku-119",
+      "category": "中国近现代",
+      "source": "zui_ku",
+      "text": "大抵天下事，从苦中得来的乐，才算是真乐。",
+      "original": "大抵天下事，从苦中得来的乐，才算是真乐。"
+    },
+    {
+      "id": "zui_ku-120",
+      "category": "中国近现代",
+      "source": "zui_ku",
+      "text": "人若能知足，虽贫不苦。",
+      "original": "人若能知足，虽贫不苦。"
+    },
+    {
+      "id": "li_bai_xing_lu_nan-167",
+      "category": "中国古代",
+      "source": "li_bai_xing_lu_nan",
+      "text": "长风破浪会有时，直挂云帆济沧海。",
+      "original": "長風破浪會有時，直挂雲帆濟滄海。"
+    },
+    {
+      "id": "seneca_letters-168",
+      "category": "外国古典",
+      "source": "seneca_letters",
+      "text": "抓紧今天的事，就不必过分指望明天。",
+      "original": "Lay hold of to-day's task, and you will not need to depend so much upon to-morrow's.",
+      "locator": "第1封"
+    },
+    {
+      "id": "luxun_look-169",
+      "category": "中国近现代",
+      "source": "luxun_look",
+      "text": "必须敢于正视，这才可望敢想，敢说，敢作，敢当。",
+      "original": "必须敢于正视，这才可望敢想，敢说，敢作，敢当。"
+    },
+    {
+      "id": "helen_keller_story-170",
+      "category": "外国近现代",
+      "source": "helen_keller_story",
+      "text": "每一次奋斗都是一次胜利。",
+      "original": "Every struggle is a victory.",
+      "locator": "作者自述第20章"
+    },
+    {
+      "id": "du_fu_wang_yue-171",
+      "category": "中国古代",
+      "source": "du_fu_wang_yue",
+      "text": "会当凌绝顶，一览众山小。",
+      "original": "會當凌絕頂，一覽衆山小。"
+    },
+    {
+      "id": "seneca_letters-172",
+      "category": "外国古典",
+      "source": "seneca_letters",
+      "text": "与能让你变得更好的人交往。",
+      "original": "Associate with those who will make a better man of you.",
+      "locator": "第7封"
+    },
+    {
+      "id": "luxun_talent-173",
+      "category": "中国近现代",
+      "source": "luxun_talent",
+      "text": "事在人为，比空等天赋的天才有把握。",
+      "original": "事在人为，比空等天赋的天才有把握。"
+    },
+    {
+      "id": "benjamin_franklin_autobio-174",
+      "category": "外国近现代",
+      "source": "benjamin_franklin_autobio",
+      "text": "立志去做该做的事。下定决心，就一定去做。",
+      "original": "Resolve to perform what you ought; perform without fail what you resolve.",
+      "locator": "志向（Resolution）"
+    },
+    {
+      "id": "wang_zhi_huan_deng_lou-175",
+      "category": "中国古代",
+      "source": "wang_zhi_huan_deng_lou",
+      "text": "欲穷千里目，更上一层楼。",
+      "original": "欲窮千里目，更上一層樓。"
+    },
+    {
+      "id": "seneca_letters-176",
+      "category": "外国古典",
+      "source": "seneca_letters",
+      "text": "想象带来的苦，往往比现实中的苦更多。",
+      "original": "we suffer more often in imagination than in reality.",
+      "locator": "第13封"
+    },
+    {
+      "id": "luxun_road-177",
+      "category": "中国近现代",
+      "source": "luxun_road",
+      "text": "什么是路？就是从没路的地方践踏出来的，从只有荆棘的地方开辟出来的。",
+      "original": "什么是路？就是从没路的地方践踏出来的，从只有荆棘的地方开辟出来的。"
+    },
+    {
+      "id": "helen_keller_story-178",
+      "category": "外国近现代",
+      "source": "helen_keller_story",
+      "text": "障碍依然存在，但假以时日，它们可以克服。",
+      "original": "There were barriers still, it is true, but barriers that could in time be swept away.",
+      "locator": "作者自述第4章"
+    },
+    {
+      "id": "liu_yu_xi_chou_le_tian-179",
+      "category": "中国古代",
+      "source": "liu_yu_xi_chou_le_tian",
+      "text": "沉舟侧畔千帆过，病树前头万木春。",
+      "original": "沉舟侧畔千帆过，病树前头万木春。"
+    },
+    {
+      "id": "seneca_letters-180",
+      "category": "外国古典",
+      "source": "seneca_letters",
+      "text": "用行动证明你说过的话。",
+      "original": "Prove your words by your deeds.",
+      "locator": "第20封"
+    },
+    {
+      "id": "luxun_talent-181",
+      "category": "中国近现代",
+      "source": "luxun_talent",
+      "text": "作品也一样，起初幼稚，不算耻辱的。",
+      "original": "作品也一样，起初幼稚，不算耻辱的。"
+    },
+    {
+      "id": "benjamin_franklin_autobio-182",
+      "category": "外国近现代",
+      "source": "benjamin_franklin_autobio",
+      "text": "珍惜时间，做有用的事，省去无谓的忙碌。",
+      "original": "Lose no time; be always employed in something useful; cut off all unnecessary actions.",
+      "locator": "勤勉（Industry）"
+    },
+    {
+      "id": "qu_yuan_li_sao-183",
+      "category": "中国古代",
+      "source": "qu_yuan_li_sao",
+      "text": "路曼曼其修远兮，吾将上下而求索。",
+      "original": "路曼曼其修远兮，吾将上下而求索。"
+    },
+    {
+      "id": "aristotle_ethics-184",
+      "category": "外国古典",
+      "source": "aristotle_ethics",
+      "text": "我们在勇敢的行动中练就勇气。",
+      "original": "and by doing brave actions brave.",
+      "locator": "第二卷第一章，1103b",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "li_da_zhao_jin-185",
+      "category": "中国近现代",
+      "source": "li_da_zhao_jin",
+      "text": "我以为世间最可宝贵的就是「今」，最易丧失的也是「今」。",
+      "original": "我以為世間最可寶貴的就是「今」，最易喪失的也是「今」。",
+      "locator": "首段"
+    },
+    {
+      "id": "frederick_douglass_emancipation-186",
+      "category": "外国近现代",
+      "source": "frederick_douglass_emancipation",
+      "text": "没有奋斗，就没有进步。",
+      "original": "If there is no struggle, there is no progress.",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "lu_you_du_shu-187",
+      "category": "中国古代",
+      "source": "lu_you_du_shu",
+      "text": "纸上得来终觉浅，绝知此事要躬行。",
+      "original": "纸上得来终觉浅，绝知此事要躬行。",
+      "locator": "后两句"
+    },
+    {
+      "id": "plutarch_listening-188",
+      "category": "外国古典",
+      "source": "plutarch_listening",
+      "text": "心智如薪柴，一点火便能燃起独立思考和求真的热情。",
+      "original": "like wood, it only requires kindling to create in it an impulse to think independently and an ardent desire for the truth.",
+      "locator": "48C",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "tao_xing_zhi_xing-189",
+      "category": "中国近现代",
+      "source": "tao_xing_zhi_xing",
+      "text": "行是知之始，知是行之成。",
+      "original": "行是知之始，知是行之成。",
+      "locator": "首段"
+    },
+    {
+      "id": "charlotte_bronte_jane_eyre-190",
+      "category": "外国近现代",
+      "source": "charlotte_bronte_jane_eyre",
+      "text": "我是一个自由的人，有独立的意志。",
+      "original": "I am a free human being with an independent will",
+      "locator": "简·爱对罗切斯特说的台词",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "zheng_xie_zhu_shi-191",
+      "category": "中国古代",
+      "source": "zheng_xie_zhu_shi",
+      "text": "千磨万击还坚劲，任尔东西南北风。",
+      "original": "千磨万击还坚劲，任尔东西南北风。",
+      "locator": "后两句"
+    },
+    {
+      "id": "aesop_tortoise_hare-192",
+      "category": "外国古典",
+      "source": "aesop_tortoise_hare",
+      "text": "赢得比赛的未必是跑得最快的人。",
+      "original": "The race is not always to the swift.",
+      "locator": "1919年版篇末寓意",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    },
+    {
+      "id": "hu_shi_qi_lu-193",
+      "category": "中国近现代",
+      "source": "hu_shi_qi_lu",
+      "text": "细心搜求事实，大胆提出假设，再细心求实证。",
+      "original": "細心搜求事實，大膽提出假設，再細心求實證。",
+      "locator": "胡适答梅光迪书"
+    },
+    {
+      "id": "franklin_roosevelt_inaugural-194",
+      "category": "外国近现代",
+      "source": "franklin_roosevelt_inaugural",
+      "text": "我们唯一需要害怕的，就是恐惧本身。",
+      "original": "the only thing we have to fear is fear itself",
+      "locator": "演说开场段",
+      "displayRights": "CC0-1.0（本仓库中文译文）"
+    }
+  ]
+}
