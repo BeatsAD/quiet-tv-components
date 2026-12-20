@@ -5,6 +5,11 @@ on:
   schedule:
     - cron: '47 10,22 * * *'
   workflow_dispatch:
+    inputs:
+      rehearse:
+        description: Generate and sign a fresh test movie without publishing
+        type: boolean
+        default: false
 
 concurrency:
   group: online-services
@@ -13,9 +18,11 @@ permissions:
   contents: read
 jobs:
   build:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && !inputs.rehearse
     runs-on: ubuntu-24.04
     timeout-minutes: 20
+    outputs:
+      revision: ${{ steps.publish.outputs.revision }}
     permissions:
       contents: write
       pages: read
@@ -27,7 +34,6 @@ jobs:
         with:
           ref: cinema-data
           path: data
-          fetch-depth: 0
       - name: Check service inputs
         run: |
           python3 -m pip install -r cinema/requirements.txt
@@ -36,35 +42,29 @@ jobs:
           python3 quotes/build_feed.py --check
           python3 icons/tools/validate.py verify --root icons
           python3 cinema/feed.py verify --data data
-      - name: Synchronize signed movie history during the compatibility period
-        if: vars.CINEMA_MODE != 'generate'
-        run: |
-          if git -C data fetch --no-tags https://github.com/BeatsAD/quiet-tv-cinema-feed.git refs/heads/feed-data; then
-            git -C data merge-base --is-ancestor HEAD FETCH_HEAD
-            test -z "$(git -C data ls-tree -r FETCH_HEAD | grep -v '^100644 blob ' || true)"
-            git -C data merge --ff-only FETCH_HEAD
-          else
-            echo "::warning::Keeping the last verified movie snapshot"
-          fi
-      - name: Generate movies after the credential cutover
-        if: vars.CINEMA_MODE == 'generate'
+      - name: Prepare today and the next three days
         env:
           TMDB_BEARER_TOKEN: ${{ secrets.TMDB_BEARER_TOKEN }}
-          CINEMA_SIGNING_KEY: ${{ secrets.CINEMA_SIGNING_KEY }}
         run: |
+          test -n "$TMDB_BEARER_TOKEN"
           python3 cinema/feed.py prepare --data data
-          python3 cinema/feed.py sign --data data
+      - name: Sign movie manifests with the existing cinema identity
+        env:
+          CINEMA_SIGNING_KEY: ${{ secrets.CINEMA_SIGNING_KEY }}
+        run: python3 cinema/feed.py sign --data data
+      - name: Verify and publish movie data and assemble the complete site
+        id: publish
+        run: |
+          python3 cinema/feed.py verify --data data
+          python3 scripts/online_site.py data site
           git -C data config user.name github-actions[bot]
           git -C data config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git -C data add -- latest.json latest.signed.json state.json days images calendar
           if ! git -C data diff --cached --quiet; then
             git -C data commit -m '更新每日电影内容'
+            git -C data push origin HEAD:refs/heads/cinema-data
           fi
-      - name: Publish verified movie data and assemble the complete site
-        run: |
-          python3 cinema/feed.py verify --data data
-          python3 scripts/online_site.py data site
-          git -C data push origin HEAD:refs/heads/cinema-data
+          echo "revision=$(git -C data rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b
         with:
@@ -84,3 +84,43 @@ jobs:
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
         with:
           artifact_name: github-pages-${{ github.run_attempt }}
+
+  verify:
+    needs: [build, deploy]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          sparse-checkout: cinema
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          ref: ${{ needs.build.outputs.revision }}
+          path: data
+      - name: Check deployed signatures, dates and image checksums
+        run: |
+          python3 -m pip install -r cinema/requirements.txt
+          python3 cinema/feed.py verify-remote --data data --url https://beatsad.github.io/quiet-tv-components/cinema/
+
+  rehearse:
+    if: github.ref == 'refs/heads/main' && inputs.rehearse == true
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          sparse-checkout: cinema
+      - run: python3 -m pip install -r cinema/requirements.txt
+      - name: Generate four fresh movies in the empty runner directory
+        env:
+          TMDB_BEARER_TOKEN: ${{ secrets.TMDB_BEARER_TOKEN }}
+        run: python3 cinema/feed.py prepare --data "$RUNNER_TEMP/rehearsal"
+      - name: Sign test manifests without publishing
+        env:
+          CINEMA_SIGNING_KEY: ${{ secrets.CINEMA_SIGNING_KEY }}
+        run: python3 cinema/feed.py sign --data "$RUNNER_TEMP/rehearsal"
+      - name: Verify all four dates, signatures and images
+        run: python3 cinema/feed.py verify --data "$RUNNER_TEMP/rehearsal"
