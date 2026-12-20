@@ -39,7 +39,7 @@ Clash 已确认矩形主体框为 `[180,51,506,349]`（326×298），方形、�
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-打开 `http://127.0.0.1:8080/tools/export.html`，选择 [example.json](example.json) 格式的配方及其中引用的透明 PNG。图像只在浏览器处理，不上传至服务。也可使用 [在线导出器](https://beatsad.github.io/quiet-tv-icons/tools/export.html)。建议每批 6–12 款，以便逐项复核。
+打开 `http://127.0.0.1:8080/tools/export.html`，选择 [example.json](example.json) 格式的配方及其中引用的透明 PNG。图像只在浏览器处理，不上传至服务。也可使用 [在线导出器](https://beatsad.github.io/quiet-tv-components/icons/tools/export.html)。建议每批 6–12 款，以便逐项复核。
 
 配方顶层 `style` 默认 `apple`（苹果风格），拟物化填写 `skeuo`。每个配方导出一种风格。`reference` 使用上表 ID，`foreground` 为所选文件的文件名。`background` 指定渐变的两个十六进制 sRGB 颜色；`scale` 默认 1，`offset` 默认 `[0,0]`，单位是正式图像素。修改缩放和偏移须检查其在三种形状上的影响。
 

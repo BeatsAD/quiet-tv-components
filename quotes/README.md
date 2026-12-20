@@ -4,10 +4,10 @@ Quiet TV 的公开励志格言源，主题包括坚持、行动、成长与应�
 
 ## 数据与部署
 
-GitHub Pages 从 `main` 的 `docs/` 发布。电视联网后按本地日期主动读取 `daily/YYYY-MM-DD.json`。支持镜像的客户端会先访问 GitHub Raw 的镜像地址，并在取数失败时回退到 GitHub Pages 和 GitHub Raw。
+统一站点从 `main` 的 `quotes/docs/` 发布。电视联网后按本地日期主动读取 `daily/YYYY-MM-DD.json`。支持镜像的客户端会先访问 GitHub Raw 的镜像地址，并在取数失败时回退到 GitHub Pages 和 GitHub Raw。
 
-- [站点首页](https://beatsad.github.io/quiet-tv-quotes/)
-- [首日接口示例](https://beatsad.github.io/quiet-tv-quotes/daily/2026-11-24.json)
+- [站点首页](https://beatsad.github.io/quiet-tv-components/quotes/)
+- [首日接口示例](https://beatsad.github.io/quiet-tv-components/quotes/daily/2026-11-24.json)
 - [格言、原文及权利状态](catalog.json)
 
 每个响应包含 `date`、`text`、`credit`。有额外署名义务的条目同时提供 `source`、`license` 和 `adaptation`。日期文件预先提交，内容更新随分支部署。

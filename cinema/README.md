@@ -14,16 +14,15 @@ python3 -m venv .venv
 .venv/bin/python feed.py verify
 ```
 
-线上入口：[每日电影](https://beatsad.github.io/quiet-tv-cinema-feed/)  [签名清单](https://beatsad.github.io/quiet-tv-cinema-feed/latest.signed.json)。
+线上入口：[每日电影](https://beatsad.github.io/quiet-tv-components/cinema/)  [签名清单](https://beatsad.github.io/quiet-tv-components/cinema/latest.signed.json)。
 
-1. 把源码发布到独立仓库 `quiet-tv-cinema-feed` 的 `main`。
-2. 在 Settings → Secrets and variables → Actions 配置 `TMDB_BEARER_TOKEN`，以及专用 RSA 私钥 `CINEMA_SIGNING_KEY`。私钥须与 `assets/cinema-public-key.der` 匹配，仅保存于维护者私有文件和 Actions Secret，不复用软件更新签名私钥。
-3. Settings → Pages → Source 选择 GitHub Actions。允许工作流写入 `feed-data` 分支；`main` 仍通过 PR 和 Validate 管理。
-4. 手动运行一次 Daily cinema feed，确认生成、部署和公网校验均成功。新版客户端地址为 `https://<用户名>.github.io/quiet-tv-cinema-feed/latest.signed.json`。原 `latest.json` 保留供已有客户端和说明页使用。
+在本目录运行制作命令。统一仓库的 Online services 每天北京时间 06:47 和 18:47 运行。默认从旧版电影服务的 `feed-data` 分支快进同步数据，逐次核对签名和图片，写入本仓库的 `cinema-data` 分支。源站暂不可达时继续使用最近校验通过的快照。旧版客户端仍从原站读取。
 
-每天北京时间 06:17 和 18:17 准备当日及未来三天的电影，按日期分别发布，已有的日期直接复用。零点不再启动固定补发任务。新版 2.0 客户端联网时预缓存未来三天的已签名清单与图片，前台跨过北京时间零点后只切换到对应日期的本地内容；待机或关机后在恢复时切换。已缓存时无需等待网络或 GitHub 调度，缓存缺失时即时补取，失败保留原背景并每 15 分钟补查。旧客户端继续读取 latest 入口，保留最近一次成功发布时的当日内容，不提前显示未来电影；旧客户端不会获得新版的零点本地切换能力。GitHub 调度仍可能延迟或被取消；超过三天的持续生成故障或设备从未取得预缓存时，仍可能需要联网补取。
+切换为本仓库直接生成时，须先在本仓库的 Actions Secrets 配置 `TMDB_BEARER_TOKEN` 和与 `assets/cinema-public-key.der` 匹配的 `CINEMA_SIGNING_KEY`。确认兼容期结束或已安排旧址同步后，将 Actions 变量 `CINEMA_MODE` 设为 `generate` 并手动运行 Online services。两种模式不能同时写同一份数据，分支出现分歧时须人工核对，不能强制覆盖。
 
-生成内容和去重历史保存在 `feed-data`，源码在 `main`。发布目录只包含 `latest.json`、`latest.signed.json`、`calendar/`、`days/`、`images/`、说明页与 TMDB 标识，不暴露内部状态、Git 元数据或令牌。流水线使用官方 Pages 上传和部署动作，不依赖提交触发 Pages 构建。PR 检查不读取密钥。
+旧服务每天北京时间 06:17 和 18:17 准备当日及未来三天的电影，按日期分别发布，已有的日期直接复用。零点不再启动固定补发任务。新版 2.0 客户端联网时预缓存未来三天的已签名清单与图片，前台跨过北京时间零点后只切换到对应日期的本地内容；待机或关机后在恢复时切换。已缓存时无需等待网络或 GitHub 调度，缓存缺失时即时补取，失败保留原背景并每 15 分钟补查。旧客户端继续读取 latest 入口，保留最近一次成功发布时的当日内容，不提前显示未来电影；旧客户端不会获得新版的零点本地切换能力。GitHub 调度仍可能延迟或被取消；超过三天的持续生成故障或设备从未取得预缓存时，仍可能需要联网补取。
+
+统一仓库的生成内容和去重历史保存在 `cinema-data`，源码在 `main`。发布目录只包含 `latest.json`、`latest.signed.json`、`calendar/`、`days/`、`images/`、说明页与 TMDB 标识，不暴露内部状态、Git 元数据或令牌。流水线使用官方 Pages 上传和部署动作，不依赖提交触发 Pages 构建。PR 检查不读取密钥。
 
 ## 内容与质量
 
@@ -48,7 +47,7 @@ python3 -m venv .venv
 
 本地测试放在 `tests/`，不随 Quiet TV 源码公开策略自动发布；运行 `.venv/bin/python -m unittest discover -s tests -v`。公开 Validate 检查生产脚本语法、依赖和命令入口，不调用 TMDB。真实选片需要有效令牌；部署后工作流验证公网 JSON 与图片 SHA-256。
 
-维护者可手动运行 Daily cinema feed 并勾选 `audit`，抽查 30 部真实候选的中文资料、原生高清横图及实际 JPEG 解码结果。统计显示在工作流日志中，不输出令牌、完整剧情或图片字节，不改变当天选片。定时任务默认不运行这项抽查。本地等价命令为 `.venv/bin/python feed.py audit --sample 30 --token-file /绝对路径/私有令牌文件`。
+旧仓库维护者可手动运行 Daily cinema feed 并勾选 `audit`，抽查 30 部真实候选的中文资料、原生高清横图及实际 JPEG 解码结果。统计显示在工作流日志中，不输出令牌、完整剧情或图片字节，不改变当天选片。定时任务默认不运行这项抽查。本地等价命令为 `.venv/bin/python feed.py audit --sample 30 --token-file /绝对路径/私有令牌文件`。
 
 中国大陆访问 GitHub Pages 的表现取决于网络，不能把单次电脑连通视为所有电视可用。新版 Quiet TV 的电影清单与图片沿用软件更新的镜像顺序：ghfast.top、gh-proxy.com、v4.gh-proxy.org，随后尝试 Pages、GitHub Raw。镜像读取本仓库 `feed-data` 分支，无需自有域名。两个已验签响应优先采用较新 revision；失败或校验错误自动换源，全部失败保留旧背景。镜像是第三方公共线路，不能保证所有地区持续可用。自有静态源须同步签名清单与图片，并在客户端构建时配置 HTTPS 地址；自定义源不会被发送到公共镜像。
 

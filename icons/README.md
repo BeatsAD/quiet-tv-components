@@ -10,7 +10,7 @@ Quiet TV 图标库提供苹果风格 75 款、拟物化 74 款和 Apple 原生 7
 
 每种风格的三种形状沿用同款已选设计，保留应用标识和配色。苹果风格的圆角正方形和圆形共用方形母稿；拟物化使用写实的皮革、金属、玻璃、木纹与陶瓷，圆角矩形延展背景，圆形缩放主体并留出安全区，避免裁掉镜头、提手和旋钮。圆角正方形使用统一的连续曲线轮廓，圆形使用标准圆轮廓；均在导出时完成抗锯齿。先按上表导出实际像素尺寸，再进行 PNG 无损压缩，不进行调色板减色。
 
-[在线浏览与按需下载](https://beatsad.github.io/quiet-tv-icons/)  [拟物化](https://beatsad.github.io/quiet-tv-icons/?style=skeuo)  [圆角正方形](https://beatsad.github.io/quiet-tv-icons/?shape=square)  [圆形](https://beatsad.github.io/quiet-tv-icons/?shape=circle)
+[在线浏览与按需下载](https://beatsad.github.io/quiet-tv-components/icons/)  [拟物化](https://beatsad.github.io/quiet-tv-components/icons/?style=skeuo)  [圆角正方形](https://beatsad.github.io/quiet-tv-components/icons/?shape=square)  [圆形](https://beatsad.github.io/quiet-tv-components/icons/?shape=circle)
 
 网页按应用用途类别分组，提供影视视频、直播应用、综合娱乐、音乐音频、网盘存储、投屏互联、系统工具、游戏娱乐、运动健康和其他应用，不再展示制作批次或身份状态筛选。可组合类别、风格、形状和搜索筛选，并逐个下载；链接中的 `category=video`、`style=apple` 与 `shape=square` 等参数可保留选择，同一主题在不同风格下归类一致。新主题在网页元数据中登记用途类别，功能尚未确认的条目归入其他应用。网页图片从同一份 `catalog.json` 获取，避免下载链接与客户端目录分离。客户端先读取小型签名目录，只请求可见缩略图和选中的正式图，不预先下载全部形状。已应用图标独立保存，离线可用。目录使用 RSA SHA-256 签名，图片按大小及 SHA-256 校验。应用名称和品牌标识用于识别对应应用，不代表官方出品或背书。
 
@@ -23,9 +23,9 @@ Quiet TV 图标库提供苹果风格 75 款、拟物化 74 款和 Apple 原生 7
 
 验证：`python3 tools/validate.py verify --root .`。CI 验证通过后才部署 GitHub Pages。
 
-新增或修订的苹果风格和拟物化图标使用[统一导出器](https://beatsad.github.io/quiet-tv-icons/tools/export.html)及[制作与发布规范](tools/design/README.md)：透明主体按六款确认稿标定，背景与三种形状按固定模板导出，每批生成深浅背景和小尺寸对照稿。新资源必须登记视觉复核结果；外轮廓、主体裁切、尺寸、格式或哈希错误阻止签名和发布，主体比例偏差超过 5% 时须填写复核原因。历史 PNG 只允许按固定哈希复用。此检查仅在制作和 CI 阶段运行，不增加电视端下载和运行工作。
+新增或修订的苹果风格和拟物化图标使用[统一导出器](https://beatsad.github.io/quiet-tv-components/icons/tools/export.html)及[制作与发布规范](tools/design/README.md)：透明主体按六款确认稿标定，背景与三种形状按固定模板导出，每批生成深浅背景和小尺寸对照稿。新资源必须登记视觉复核结果；外轮廓、主体裁切、尺寸、格式或哈希错误阻止签名和发布，主体比例偏差超过 5% 时须填写复核原因。历史 PNG 只允许按固定哈希复用。此检查仅在制作和 CI 阶段运行，不增加电视端下载和运行工作。
 
-第 16 版新增 K歌、皮皮狗和剧迷，分别归入音乐音频、其他应用和影视视频。每款均提供[苹果风格](https://beatsad.github.io/quiet-tv-icons/?style=apple)和[拟物化](https://beatsad.github.io/quiet-tv-icons/?style=skeuo)的三种形状。新资源位于 `images/apple/v9/` 和 `images/skeuo/v5/`。三款可按名称搜索，未绑定包名，批量替换时需要手动确认。
+第 16 版新增 K歌、皮皮狗和剧迷，分别归入音乐音频、其他应用和影视视频。每款均提供[苹果风格](https://beatsad.github.io/quiet-tv-components/icons/?style=apple)和[拟物化](https://beatsad.github.io/quiet-tv-components/icons/?style=skeuo)的三种形状。新资源位于 `images/apple/v9/` 和 `images/skeuo/v5/`。三款可按名称搜索，未绑定包名，批量替换时需要手动确认。
 
 新增日历、通用投屏和电视管家，提供苹果风格与拟物化的三种形状。日历、电视管家归入系统工具，投屏归入投屏互联；三项均可手动选择，批量替换时须确认匹配。资源分别位于 `images/apple/v8/` 和 `images/skeuo/v4/`。第 14 版签名目录小于 256 KiB。
 
@@ -47,7 +47,7 @@ Quiet TV 图标库提供苹果风格 75 款、拟物化 74 款和 Apple 原生 7
 
 ### Apple 原生图标
 
-[浏览 Apple 原生图标](https://beatsad.github.io/quiet-tv-icons/?style=macos-original)。共 75 款 macOS 图标，每款有圆角矩形、圆角正方形和圆形，均可下载 PNG。图案根据 macOS 图标适配 Quiet TV 的外框和比例，圆形沿用已复核的去高光边版本。商标与原图标权利归 Apple 或相应权利人；本专区为第三方适配，不是 Apple 官方发布或背书。
+[浏览 Apple 原生图标](https://beatsad.github.io/quiet-tv-components/icons/?style=macos-original)。共 75 款 macOS 图标，每款有圆角矩形、圆角正方形和圆形，均可下载 PNG。图案根据 macOS 图标适配 Quiet TV 的外框和比例，圆形沿用已复核的去高光边版本。商标与原图标权利归 Apple 或相应权利人；本专区为第三方适配，不是 Apple 官方发布或背书。
 
 国际象棋、归档实用工具、图像捕捉、无线诊断、自动操作、脚本编辑器和 Siri AI 的新版圆角矩形使用 `images/macos-original/v3/`。「电视」的新版圆角矩形使用 `images/macos-original/v4/`。旧版图片可通过原链接下载。
 

@@ -15,6 +15,19 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+      - name: Verify signed screensavers and quote calendar
+        run: |
+          python3 scripts/verify_screensavers.py
+          python3 quotes/build_feed.py --check
+      - name: Verify icon catalog, artwork and templates
+        run: python3 icons/tools/validate.py verify --root icons
+      - name: Protect published assets and trust keys
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git fetch --no-tags --depth=1 origin "$BASE_SHA"
+          git diff --exit-code --no-renames --diff-filter=MD "$BASE_SHA" -- icons/images/ icons/tools/design/legacy-assets.json screensavers/packs/ screensavers/previews/ screensavers/hd/ media/ icons/public-key.der screensavers/public-key.der cinema/assets/cinema-public-key.der app/src/main/assets/components/
       - name: Verify desktop media signature and archives
         run: python3 scripts/desktop_media.py
       - name: Verify Android component client
