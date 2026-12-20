@@ -1,6 +1,18 @@
-# Quiet TV 天气壁纸组件
+# Quiet TV 天气壁纸与桌面素材
 
 本仓库包含 QuietTV 可选组件的资源、打包工具和 [Android 组件下载接入代码](client/android/README.md)。动态天气组件 2.0.0 使用独立 `weather-v2.0.0` 标签发布，主程序安装包继续在 `BeatsAD/quiet-tv` 管理。这里不包含桌面界面、完整主程序工程或 APK。
+
+## 桌面离线素材
+
+[签名清单](feeds/desktop-media.json) 按主程序兼容档位列出 [ZIP 原文件](media/)。文件名含内容摘要，已使用的文件名不可覆盖。节日祝福有 PNG 和 WebP 两种版本，儿童休息背景和屏保预览图共用。雨声与雷声适用于支持动态天气的安卓 5 及以上版本。手机扫码设置可从“更新与帮助 → 离线素材”导入页面所示的 ZIP，无需解压。
+
+支持本清单的电视会按需下载，保留校验通过的素材供离线使用。新修订须沿用同一套文件名和格式约定。更新主程序打包工具生成的三个档位目录后，用外部桌面素材私钥签名，修订号须递增。仓库只保存公钥，天气组件的密钥和清单保持独立。
+
+```sh
+# 三个子目录名依次为 standard、legacy14、legacy19
+python3 scripts/desktop_media.py --input <素材目录> --revision <新修订号> --key <仓库外的桌面素材私钥路径>
+python3 scripts/desktop_media.py
+```
 
 ## 使用
 
