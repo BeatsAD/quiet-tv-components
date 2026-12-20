@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "revision": 20261223000001,
+  "content_date": "2026-12-23",
+  "timezone": "Asia/Shanghai",
+  "published_at": "2026-12-20T08:58:23.581171+08:00",
+  "movie": {
+    "provider": "tmdb",
+    "id": 9502,
+    "title": "功夫熊猫",
+    "year": 2008,
+    "overview": "好食懒做的熊猫阿宝，一直醉心中国功夫，一次误打误撞竟然被认定为传说中的武林高手──龙战士，奉命去对付刚逃狱的魔头大豹！一代宗师施福大师因而要面对人生最大的挑战──如何在迫切的时间内，将拥有一身豪华臀、麒麟臂、肚腩肉、不能看也不能打的大熊猫，训练成为名震江湖的功夫大师？",
+    "summary": "好食懒做的熊猫阿宝，一直醉心中国功夫，一次误打误撞竟然被认定为传说中的武林高手──龙战士，奉命去对付刚逃狱的魔头大豹！",
+    "text_locale": "zh-CN",
+    "rating": {
+      "provider": "TMDB",
+      "value": 7.3,
+      "vote_count": 13320
+    },
+    "source_url": "https://www.themoviedb.org/movie/9502"
+  },
+  "image": {
+    "path": "images/9502/d0ba91f9f7cceb3ede8219b73e0868e111d86103b6492de51c20f687d00f6fd0.jpg",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 209305,
+    "sha256": "d0ba91f9f7cceb3ede8219b73e0868e111d86103b6492de51c20f687d00f6fd0"
+  }
+}
