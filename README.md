@@ -1,6 +1,6 @@
 # Quiet TV 在线服务组件
 
-[在线服务首页](https://beatsad.github.io/quiet-tv-components/) 提供电视桌面在线内容。应用安装包和软件升级仍由 [Quiet TV 主仓库](https://github.com/BeatsAD/quiet-tv) 管理。
+[在线服务首页](https://beatsad.github.io/quiet-tv-components/) 提供电视桌面在线内容。电视及手机助手的应用安装包由 [Quiet TV 主仓库](https://github.com/BeatsAD/quiet-tv) 管理。
 
 | 服务 | 维护入口 | 公开内容 |
 | --- | --- | --- |
@@ -8,6 +8,7 @@
 | 在线屏保 | [屏保库](screensavers/README.md) | [签名目录](screensavers/latest.signed.json) |
 | 每日电影 | [生成器](cinema/README.md) | [今日推荐](https://beatsad.github.io/quiet-tv-components/cinema/) |
 | 每日格言 | [格言库](quotes/README.md) | [日期接口](https://beatsad.github.io/quiet-tv-components/quotes/) |
+| 手机助手更新 | [清单校验](scripts/verify_mobile.py) | [独立签名清单](feeds/mobile-v1.json) |
 | 桌面离线素材 | [素材文件](media/) | [签名清单](feeds/desktop-media.json) |
 | 天气壁纸 | [静态壁纸清单](feeds/weather-static.json) | [组件下载](https://github.com/BeatsAD/quiet-tv-components/releases) |
 
@@ -15,7 +16,9 @@
 
 进入对应的子目录执行该服务的制作命令，按服务保留原签名公钥、内容版本和不可变文件名。不同服务的签名私钥、令牌及应用签名材料不得提交。电影数据保存在独立的 [cinema-data 分支](https://github.com/BeatsAD/quiet-tv-components/tree/cinema-data)，由本仓库独立选片、生成、签名和发布。其他服务随主分支更新。
 
-[站点工作流](.github/workflows/online.yml) 合并各目录后一次性部署，每次构建保留所有服务。单项验证失败不会替换上次成功发布的站点。每日电影旧站仅保留历史数据，其他服务的旧网址在过渡期继续提供旧版访问。图标、影片资料及第三方资源的权利归属见各目录说明。
+[站点工作流](.github/workflows/online.yml) 合并各目录后一次性部署，每次构建保留所有服务。单项验证失败不会替换上次成功发布的站点。旧服务仓库仅保留历史数据，统一站点不读取旧仓库。已安装且固定使用旧地址的客户端需要升级才能收到后续更新。图标、影片资料及第三方资源的权利归属见各目录说明。
+
+手机助手沿用独立的签名公钥。修订号 2 的清单只有已签名的暂无更新状态，不提供安装包。后续有新版本时使用主仓库的手机专用发布标签和更高修订号，验证通过后更新同一清单。
 
 ## 天气组件
 

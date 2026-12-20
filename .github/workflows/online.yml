@@ -38,6 +38,7 @@ jobs:
         run: |
           python3 -m pip install -r cinema/requirements.txt
           python3 scripts/desktop_media.py
+          python3 scripts/verify_mobile.py
           python3 scripts/verify_screensavers.py
           python3 quotes/build_feed.py --check
           python3 icons/tools/validate.py verify --root icons
