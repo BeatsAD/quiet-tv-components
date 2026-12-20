@@ -1,0 +1,2384 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "quiettv",
+      "name": "QuietTV",
+      "nameEn": "QuietTV",
+      "style": "apple",
+      "form": "icon",
+      "shape": "rectangle",
+      "reference": "super-live",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "foreground-v7.png",
+        "sha256": "7f76239ed092ebfde1c9847c7a90f62d41ce23050ba5adea6c76355b087e3a2e",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          155,
+          252,
+          1088,
+          1015
+        ]
+      },
+      "subject": {
+        "core": [
+          189.6,
+          66.91939978563775,
+          522.4,
+          339.08060021436233
+        ],
+        "paint": [
+          186.74640943193998,
+          63.352411575562726,
+          524.8968917470525,
+          340.15069667738476
+        ],
+        "transform": [
+          134.31168274383708,
+          -22.968703108252924,
+          0.35669882100750266
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 720,
+        "height": 405,
+        "bytes": 127525,
+        "sha256": "78d994873c7ba61202f60e61000804e5a97c949c0cdc91eacee57b6be6ac17d8",
+        "path": "images/apple/v6/icons/quiettv-rectangle.png"
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 180,
+        "bytes": 25735,
+        "sha256": "cb645e752093bdd73165ad53462f8c3c4de17006225ea53c32ca5c15596895ba",
+        "path": "images/apple/v6/thumbnails/quiettv-rectangle.png"
+      },
+      "review": {
+        "note": "用户已确认冰蓝近色磨砂方案。保留 Q 形屏幕、右下尾笔和短底座；浅天青与雾蓝蓝灰形成局部冷色过渡。已查看三种形状、深浅背景和小尺寸对照，主体视觉重量接近超级直播基准，比例与中心无警告，无轮廓裁切或明显杂边。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "quiettv",
+      "name": "QuietTV",
+      "nameEn": "QuietTV",
+      "style": "apple",
+      "form": "icon",
+      "shape": "square",
+      "reference": "super-live",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "foreground-v7.png",
+        "sha256": "7f76239ed092ebfde1c9847c7a90f62d41ce23050ba5adea6c76355b087e3a2e",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          155,
+          252,
+          1088,
+          1015
+        ]
+      },
+      "subject": {
+        "core": [
+          76.02000000000001,
+          107.08709539121114,
+          438.98,
+          403.91290460878884
+        ],
+        "paint": [
+          72.90780278670954,
+          103.19684887459806,
+          441.7031725616291,
+          405.0799785637728
+        ],
+        "transform": [
+          15.721178992497329,
+          9.052883172561621,
+          0.3890246516613076
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 103842,
+        "sha256": "38b216dcb09b2b5be65302d280b709d1c6590d19a96473de794eb74deac5109e",
+        "path": "images/apple/v6/icons/quiettv-square.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 32315,
+        "sha256": "7d31684b5ef085d87577c8a2612886821bc6c87e9bfdbbd1cae42209118075ac",
+        "path": "images/apple/v6/thumbnails/quiettv-square.png"
+      },
+      "review": {
+        "note": "用户已确认冰蓝近色磨砂方案。保留 Q 形屏幕、右下尾笔和短底座；浅天青与雾蓝蓝灰形成局部冷色过渡。已查看三种形状、深浅背景和小尺寸对照，主体视觉重量接近超级直播基准，比例与中心无警告，无轮廓裁切或明显杂边。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "quiettv",
+      "name": "QuietTV",
+      "nameEn": "QuietTV",
+      "style": "apple",
+      "form": "icon",
+      "shape": "circle",
+      "reference": "super-live",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "foreground-v7.png",
+        "sha256": "7f76239ed092ebfde1c9847c7a90f62d41ce23050ba5adea6c76355b087e3a2e",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          155,
+          252,
+          1088,
+          1015
+        ]
+      },
+      "subject": {
+        "core": [
+          76.02000000000001,
+          107.08709539121114,
+          438.98,
+          403.91290460878884
+        ],
+        "paint": [
+          72.90780278670954,
+          103.19684887459806,
+          441.7031725616291,
+          405.0799785637728
+        ],
+        "transform": [
+          15.721178992497329,
+          9.052883172561621,
+          0.3890246516613076
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 104318,
+        "sha256": "87b710c91e5f8e574fa1b8bc9cf8749b874b1cb2046c4b0c7d587e8ff90bdced",
+        "path": "images/apple/v6/icons/quiettv-circle.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 32913,
+        "sha256": "b1bc082dc7fe87b813f527cd2420c2bf74b57bbe507c3eb6530e2ffd5d23b26f",
+        "path": "images/apple/v6/thumbnails/quiettv-circle.png"
+      },
+      "review": {
+        "note": "用户已确认冰蓝近色磨砂方案。保留 Q 形屏幕、右下尾笔和短底座；浅天青与雾蓝蓝灰形成局部冷色过渡。已查看三种形状、深浅背景和小尺寸对照，主体视觉重量接近超级直播基准，比例与中心无警告，无轮廓裁切或明显杂边。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "calendar",
+      "name": "日历",
+      "nameEn": "Calendar",
+      "style": "apple",
+      "form": "icon",
+      "shape": "rectangle",
+      "reference": "honey-video",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "calendar.png",
+        "sha256": "1c131da526d3c0db5c95fa7e821a3f168fd7225f0feaf2afe4df682f1b72ecbc",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          183,
+          202,
+          1065,
+          1058
+        ]
+      },
+      "subject": {
+        "core": [
+          195,
+          49.71655328798188,
+          515,
+          360.28344671201813
+        ],
+        "paint": [
+          194.27437641723355,
+          48.990929705215436,
+          515.3628117913833,
+          360.6462585034014
+        ],
+        "transform": [
+          128.60544217687075,
+          -23.571428571428555,
+          0.36281179138321995
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 720,
+        "height": 405,
+        "bytes": 124160,
+        "sha256": "fe1e702fd5f829765a17d6ea7569eb69c6091c9db824fe01a585b451e23b9e94",
+        "path": "images/apple/v8/icons/calendar-rectangle.png"
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 180,
+        "bytes": 25080,
+        "sha256": "6ac1a6293b0fec47d6e071b3d1f9d5936ca99d215d8ca5458b2d1d390c78740b",
+        "path": "images/apple/v8/thumbnails/calendar-rectangle.png"
+      },
+      "review": {
+        "note": "逐项在深浅底核对三种外轮廓，160×90 可辨日期、投屏波纹和清洁刷，96×96 方形及圆形保留完整主体和安全留白。",
+        "deviationNote": "电视管家横版相对影视仓基准增宽 10%，让电视与金色清洁刷保持确认稿的视觉重量。已检查 160×90 缩略图与四边留白。"
+      }
+    },
+    {
+      "id": "calendar",
+      "name": "日历",
+      "nameEn": "Calendar",
+      "style": "apple",
+      "form": "icon",
+      "shape": "square",
+      "reference": "honey-video",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "calendar.png",
+        "sha256": "1c131da526d3c0db5c95fa7e821a3f168fd7225f0feaf2afe4df682f1b72ecbc",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          183,
+          202,
+          1065,
+          1058
+        ]
+      },
+      "subject": {
+        "core": [
+          86,
+          89.89342403628119,
+          418,
+          412.1065759637188
+        ],
+        "paint": [
+          85.24716553287982,
+          89.14058956916101,
+          418.3764172335601,
+          412.4829931972789
+        ],
+        "transform": [
+          17.115646258503403,
+          13.857142857142861,
+          0.3764172335600907
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 97910,
+        "sha256": "7264be9bedbdf69e0f0d003fa2aa29d9f66c5882a509f94713edfc39288d5c2b",
+        "path": "images/apple/v8/icons/calendar-square.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 27732,
+        "sha256": "bb95ae0fd20ccdabfeb8fc336f4ad5c4fbf2280b05c6728abba6060f6105243e",
+        "path": "images/apple/v8/thumbnails/calendar-square.png"
+      },
+      "review": {
+        "note": "逐项在深浅底核对三种外轮廓，160×90 可辨日期、投屏波纹和清洁刷，96×96 方形及圆形保留完整主体和安全留白。",
+        "deviationNote": "电视管家横版相对影视仓基准增宽 10%，让电视与金色清洁刷保持确认稿的视觉重量。已检查 160×90 缩略图与四边留白。"
+      }
+    },
+    {
+      "id": "calendar",
+      "name": "日历",
+      "nameEn": "Calendar",
+      "style": "apple",
+      "form": "icon",
+      "shape": "circle",
+      "reference": "honey-video",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "calendar.png",
+        "sha256": "1c131da526d3c0db5c95fa7e821a3f168fd7225f0feaf2afe4df682f1b72ecbc",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          183,
+          202,
+          1065,
+          1058
+        ]
+      },
+      "subject": {
+        "core": [
+          86,
+          89.89342403628119,
+          418,
+          412.1065759637188
+        ],
+        "paint": [
+          85.24716553287982,
+          89.14058956916101,
+          418.3764172335601,
+          412.4829931972789
+        ],
+        "transform": [
+          17.115646258503403,
+          13.857142857142861,
+          0.3764172335600907
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 97619,
+        "sha256": "01690245453ca881edf54ef5cf52dddfcc60ef12178cb0e6ca5fd05965beead8",
+        "path": "images/apple/v8/icons/calendar-circle.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 28494,
+        "sha256": "198a4adb9778c13e556f9253a6cc5aafb1a31aa80cd67b553a87c187676e66cb",
+        "path": "images/apple/v8/thumbnails/calendar-circle.png"
+      },
+      "review": {
+        "note": "逐项在深浅底核对三种外轮廓，160×90 可辨日期、投屏波纹和清洁刷，96×96 方形及圆形保留完整主体和安全留白。",
+        "deviationNote": "电视管家横版相对影视仓基准增宽 10%，让电视与金色清洁刷保持确认稿的视觉重量。已检查 160×90 缩略图与四边留白。"
+      }
+    },
+    {
+      "id": "screen-cast",
+      "name": "投屏",
+      "nameEn": "Screen Cast",
+      "style": "apple",
+      "form": "icon",
+      "shape": "rectangle",
+      "reference": "video-warehouse",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "screen-cast.png",
+        "sha256": "87d626a47916255fb3358cb5d89dd97e9df515af5d15de44eaf95d362845cab7",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          131,
+          314,
+          1109,
+          977
+        ]
+      },
+      "subject": {
+        "core": [
+          166,
+          69.84049079754601,
+          550,
+          330.15950920245405
+        ],
+        "paint": [
+          165.21472392638034,
+          69.4478527607362,
+          550.7852760736196,
+          330.9447852760736
+        ],
+        "transform": [
+          114.5644171779141,
+          -53.4478527607362,
+          0.39263803680981596
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 720,
+        "height": 405,
+        "bytes": 142476,
+        "sha256": "660615642572d6b9754a51cd7906b805d98b07afc884d4cf9d8ef562e48aff85",
+        "path": "images/apple/v8/icons/screen-cast-rectangle.png"
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 180,
+        "bytes": 27698,
+        "sha256": "8258b3b007ec75f1e39c3dc0547ceb299b463be805060ed0c13d0d6b668f7ffc",
+        "path": "images/apple/v8/thumbnails/screen-cast-rectangle.png"
+      },
+      "review": {
+        "note": "逐项在深浅底核对三种外轮廓，160×90 可辨日期、投屏波纹和清洁刷，96×96 方形及圆形保留完整主体和安全留白。",
+        "deviationNote": "电视管家横版相对影视仓基准增宽 10%，让电视与金色清洁刷保持确认稿的视觉重量。已检查 160×90 缩略图与四边留白。"
+      }
+    },
+    {
+      "id": "screen-cast",
+      "name": "投屏",
+      "nameEn": "Screen Cast",
+      "style": "apple",
+      "form": "icon",
+      "shape": "square",
+      "reference": "video-warehouse",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "screen-cast.png",
+        "sha256": "87d626a47916255fb3358cb5d89dd97e9df515af5d15de44eaf95d362845cab7",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          131,
+          314,
+          1109,
+          977
+        ]
+      },
+      "subject": {
+        "core": [
+          81.99999999999997,
+          125.00920245398773,
+          436,
+          364.99079754601223
+        ],
+        "paint": [
+          81.27607361963189,
+          124.64723926380367,
+          436.7239263803681,
+          365.7147239263803
+        ],
+        "transform": [
+          34.582822085889546,
+          11.352760736196302,
+          0.3619631901840491
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 85029,
+        "sha256": "5df3c341b963d5598f660da20ca815f88e7d887ffba327c495d37aedcadd45a6",
+        "path": "images/apple/v8/icons/screen-cast-square.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 25267,
+        "sha256": "dc3114e18235cf98a97759b8a7dbf825222871a9ef6ca4b02889b4a13d9e4f7a",
+        "path": "images/apple/v8/thumbnails/screen-cast-square.png"
+      },
+      "review": {
+        "note": "逐项在深浅底核对三种外轮廓，160×90 可辨日期、投屏波纹和清洁刷，96×96 方形及圆形保留完整主体和安全留白。",
+        "deviationNote": "电视管家横版相对影视仓基准增宽 10%，让电视与金色清洁刷保持确认稿的视觉重量。已检查 160×90 缩略图与四边留白。"
+      }
+    },
+    {
+      "id": "screen-cast",
+      "name": "投屏",
+      "nameEn": "Screen Cast",
+      "style": "apple",
+      "form": "icon",
+      "shape": "circle",
+      "reference": "video-warehouse",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "screen-cast.png",
+        "sha256": "87d626a47916255fb3358cb5d89dd97e9df515af5d15de44eaf95d362845cab7",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          131,
+          314,
+          1109,
+          977
+        ]
+      },
+      "subject": {
+        "core": [
+          81.99999999999997,
+          125.00920245398773,
+          436,
+          364.99079754601223
+        ],
+        "paint": [
+          81.27607361963189,
+          124.64723926380367,
+          436.7239263803681,
+          365.7147239263803
+        ],
+        "transform": [
+          34.582822085889546,
+          11.352760736196302,
+          0.3619631901840491
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 85648,
+        "sha256": "79213116f3d611e70f5609567234c70eabbf2314ef08ce377b772b110f247a25",
+        "path": "images/apple/v8/icons/screen-cast-circle.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 25915,
+        "sha256": "38b84759da49ba908746793fb365c60280170e041599ff286498aba475ddd860",
+        "path": "images/apple/v8/thumbnails/screen-cast-circle.png"
+      },
+      "review": {
+        "note": "逐项在深浅底核对三种外轮廓，160×90 可辨日期、投屏波纹和清洁刷，96×96 方形及圆形保留完整主体和安全留白。",
+        "deviationNote": "电视管家横版相对影视仓基准增宽 10%，让电视与金色清洁刷保持确认稿的视觉重量。已检查 160×90 缩略图与四边留白。"
+      }
+    },
+    {
+      "id": "tv-manager",
+      "name": "电视管家",
+      "nameEn": "TV Manager",
+      "style": "apple",
+      "form": "icon",
+      "shape": "rectangle",
+      "reference": "video-warehouse",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "tv-manager.png",
+        "sha256": "e73ed58d13667191ae6db5b22812cb05d881b7461764344523aca7c6920f0e46",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          157,
+          379,
+          1098,
+          1015
+        ]
+      },
+      "subject": {
+        "core": [
+          146.8,
+          57.25483528161527,
+          569.2,
+          342.7451647183847
+        ],
+        "paint": [
+          145.90223166843782,
+          56.805951115834205,
+          570.0977683315622,
+          343.64293304994686
+        ],
+        "transform": [
+          76.32518597236981,
+          -112.87226354941555,
+          0.448884165781084
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 720,
+        "height": 405,
+        "bytes": 170556,
+        "sha256": "a1f401c041707430988f20b3ad4f8eb3523e1f84f2200efa56f2e8590bfe897b",
+        "path": "images/apple/v8/icons/tv-manager-rectangle.png"
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 180,
+        "bytes": 35885,
+        "sha256": "fe393db079dd6e52e761d8a35e2176a07f81487b22b3d46847ad3a64feef877c",
+        "path": "images/apple/v8/thumbnails/tv-manager-rectangle.png"
+      },
+      "review": {
+        "note": "逐项在深浅底核对三种外轮廓，160×90 可辨日期、投屏波纹和清洁刷，96×96 方形及圆形保留完整主体和安全留白。",
+        "deviationNote": "电视管家横版相对影视仓基准增宽 10%，让电视与金色清洁刷保持确认稿的视觉重量。已检查 160×90 缩略图与四边留白。"
+      }
+    },
+    {
+      "id": "tv-manager",
+      "name": "电视管家",
+      "nameEn": "TV Manager",
+      "style": "apple",
+      "form": "icon",
+      "shape": "square",
+      "reference": "video-warehouse",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "tv-manager.png",
+        "sha256": "e73ed58d13667191ae6db5b22812cb05d881b7461764344523aca7c6920f0e46",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          157,
+          379,
+          1098,
+          1015
+        ]
+      },
+      "subject": {
+        "core": [
+          74.91999999999997,
+          120.58461211477152,
+          443.08,
+          369.4153878852285
+        ],
+        "paint": [
+          74.13751328374067,
+          120.19336875664186,
+          443.8624867162593,
+          370.1978746014878
+        ],
+        "transform": [
+          13.494792773645031,
+          -27.69662061636558,
+          0.39124335812964933
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 94955,
+        "sha256": "175d7d70dae93540ba8daa78168165a9d55ec9d06ac364b85ac98527f1d9b232",
+        "path": "images/apple/v8/icons/tv-manager-square.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 29841,
+        "sha256": "51721a28cfefa93ef852aeae49926865e16ead017abc5261ede6ea89667d092a",
+        "path": "images/apple/v8/thumbnails/tv-manager-square.png"
+      },
+      "review": {
+        "note": "逐项在深浅底核对三种外轮廓，160×90 可辨日期、投屏波纹和清洁刷，96×96 方形及圆形保留完整主体和安全留白。",
+        "deviationNote": "电视管家横版相对影视仓基准增宽 10%，让电视与金色清洁刷保持确认稿的视觉重量。已检查 160×90 缩略图与四边留白。"
+      }
+    },
+    {
+      "id": "tv-manager",
+      "name": "电视管家",
+      "nameEn": "TV Manager",
+      "style": "apple",
+      "form": "icon",
+      "shape": "circle",
+      "reference": "video-warehouse",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "tv-manager.png",
+        "sha256": "e73ed58d13667191ae6db5b22812cb05d881b7461764344523aca7c6920f0e46",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          157,
+          379,
+          1098,
+          1015
+        ]
+      },
+      "subject": {
+        "core": [
+          74.91999999999997,
+          120.58461211477152,
+          443.08,
+          369.4153878852285
+        ],
+        "paint": [
+          74.13751328374067,
+          120.19336875664186,
+          443.8624867162593,
+          370.1978746014878
+        ],
+        "transform": [
+          13.494792773645031,
+          -27.69662061636558,
+          0.39124335812964933
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 95540,
+        "sha256": "0b3fac3e26459d3be7978e0e81c7371b071e986b50208c2f1b22df160aa66014",
+        "path": "images/apple/v8/icons/tv-manager-circle.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 30453,
+        "sha256": "af746e54d707f37f30a4eeaafed7d2714f2c2b078c391df8b6ffe35003219b5b",
+        "path": "images/apple/v8/thumbnails/tv-manager-circle.png"
+      },
+      "review": {
+        "note": "逐项在深浅底核对三种外轮廓，160×90 可辨日期、投屏波纹和清洁刷，96×96 方形及圆形保留完整主体和安全留白。",
+        "deviationNote": "电视管家横版相对影视仓基准增宽 10%，让电视与金色清洁刷保持确认稿的视觉重量。已检查 160×90 缩略图与四边留白。"
+      }
+    },
+    {
+      "id": "calendar",
+      "name": "日历",
+      "nameEn": "Calendar",
+      "style": "skeuo",
+      "form": "icon",
+      "shape": "rectangle",
+      "reference": "honey-video",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "calendar.png",
+        "sha256": "4fdaaac6145c6e74b9e27873d160e7f9ac1f72a724da66eb1224f3951c74bbfb",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          141,
+          92,
+          1094,
+          1139
+        ]
+      },
+      "subject": {
+        "core": [
+          209.36485195797513,
+          44.99999999999999,
+          500.63514804202487,
+          365
+        ],
+        "paint": [
+          208.7535816618911,
+          44.69436485195797,
+          500.9407831900669,
+          365.61127029608406
+        ],
+        "transform": [
+          166.27029608404965,
+          16.881566380133705,
+          0.30563514804202485
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 720,
+        "height": 405,
+        "bytes": 234120,
+        "sha256": "cd7ca38ea59a683e25b0cfc439fe1798b9c919bbd3c3156f9688222394d69806",
+        "path": "images/skeuo/v4/icons/calendar-rectangle.png"
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 180,
+        "bytes": 38965,
+        "sha256": "6a44770754064a380e16ac7c995d1a54cb4180e9d6547317d3c9dd9a562e34b9",
+        "path": "images/skeuo/v4/thumbnails/calendar-rectangle.png"
+      },
+      "review": {
+        "note": "深浅底下核对独立主体和外轮廓，160×90 仍可辨装订环、屏内投屏符号和刷头，96×96 方形及圆形保留支架、波纹与刷柄。",
+        "deviationNote": "电视管家横版相对影视仓基准增宽 10%，保留电视与前置刷头的相对尺度。已检查 160×90 缩略图和外缘。"
+      }
+    },
+    {
+      "id": "calendar",
+      "name": "日历",
+      "nameEn": "Calendar",
+      "style": "skeuo",
+      "form": "icon",
+      "shape": "square",
+      "reference": "honey-video",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "calendar.png",
+        "sha256": "4fdaaac6145c6e74b9e27873d160e7f9ac1f72a724da66eb1224f3951c74bbfb",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          141,
+          92,
+          1094,
+          1139
+        ]
+      },
+      "subject": {
+        "core": [
+          100.90353390639925,
+          85.00000000000001,
+          403.0964660936007,
+          417
+        ],
+        "paint": [
+          100.26934097421204,
+          84.68290353390641,
+          403.41356255969436,
+          417.63419293218726
+        ],
+        "transform": [
+          56.192932187201535,
+          55.82712511938874,
+          0.31709646609360076
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 165412,
+        "sha256": "a8f8699762a776abeaac82e9b1ff9925adce709e6d9eaa30af43d4d0237fa5fc",
+        "path": "images/skeuo/v4/icons/calendar-square.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 45013,
+        "sha256": "6a6facd5554f8722e9316b82eb7d9c76f97dc8f23538219726e08091d5c91fd5",
+        "path": "images/skeuo/v4/thumbnails/calendar-square.png"
+      },
+      "review": {
+        "note": "深浅底下核对独立主体和外轮廓，160×90 仍可辨装订环、屏内投屏符号和刷头，96×96 方形及圆形保留支架、波纹与刷柄。",
+        "deviationNote": "电视管家横版相对影视仓基准增宽 10%，保留电视与前置刷头的相对尺度。已检查 160×90 缩略图和外缘。"
+      }
+    },
+    {
+      "id": "calendar",
+      "name": "日历",
+      "nameEn": "Calendar",
+      "style": "skeuo",
+      "form": "icon",
+      "shape": "circle",
+      "reference": "honey-video",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "calendar.png",
+        "sha256": "4fdaaac6145c6e74b9e27873d160e7f9ac1f72a724da66eb1224f3951c74bbfb",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          141,
+          92,
+          1094,
+          1139
+        ]
+      },
+      "subject": {
+        "core": [
+          100.90353390639925,
+          85.00000000000001,
+          403.0964660936007,
+          417
+        ],
+        "paint": [
+          100.26934097421204,
+          84.68290353390641,
+          403.41356255969436,
+          417.63419293218726
+        ],
+        "transform": [
+          56.192932187201535,
+          55.82712511938874,
+          0.31709646609360076
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 165570,
+        "sha256": "f3141035fb34c9d161b01639985442934301e93ef16bee4e4c801d6691112434",
+        "path": "images/skeuo/v4/icons/calendar-circle.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 45548,
+        "sha256": "6786963c94d5f97708251b34206ab3bda73ccab8ef9b622deb52ff701cfcd3c4",
+        "path": "images/skeuo/v4/thumbnails/calendar-circle.png"
+      },
+      "review": {
+        "note": "深浅底下核对独立主体和外轮廓，160×90 仍可辨装订环、屏内投屏符号和刷头，96×96 方形及圆形保留支架、波纹与刷柄。",
+        "deviationNote": "电视管家横版相对影视仓基准增宽 10%，保留电视与前置刷头的相对尺度。已检查 160×90 缩略图和外缘。"
+      }
+    },
+    {
+      "id": "screen-cast",
+      "name": "投屏",
+      "nameEn": "Screen Cast",
+      "style": "skeuo",
+      "form": "icon",
+      "shape": "rectangle",
+      "reference": "video-warehouse",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "screen-cast.png",
+        "sha256": "f49c80c389ed7ae6ef77564dcc01409e0c473284f03a8c7fdef734bb9e73d931",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          61,
+          257,
+          1195,
+          1024
+        ]
+      },
+      "subject": {
+        "core": [
+          166,
+          70.13756613756614,
+          550,
+          329.8624338624338
+        ],
+        "paint": [
+          164.984126984127,
+          69.46031746031746,
+          550.6772486772486,
+          330.53968253968253
+        ],
+        "transform": [
+          145.34391534391534,
+          -16.888888888888886,
+          0.3386243386243386
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 720,
+        "height": 405,
+        "bytes": 134988,
+        "sha256": "1f8f380b6b7d27d3640bb110c5f67b037e99670178157f96757c5b6840eadcc5",
+        "path": "images/skeuo/v4/icons/screen-cast-rectangle.png"
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 180,
+        "bytes": 33844,
+        "sha256": "90ddaadd76bbd657c9712e36a872f5c49544fcf9265fac7f028614be654249c6",
+        "path": "images/skeuo/v4/thumbnails/screen-cast-rectangle.png"
+      },
+      "review": {
+        "note": "深浅底下核对独立主体和外轮廓，160×90 仍可辨装订环、屏内投屏符号和刷头，96×96 方形及圆形保留支架、波纹与刷柄。",
+        "deviationNote": "电视管家横版相对影视仓基准增宽 10%，保留电视与前置刷头的相对尺度。已检查 160×90 缩略图和外缘。"
+      }
+    },
+    {
+      "id": "screen-cast",
+      "name": "投屏",
+      "nameEn": "Screen Cast",
+      "style": "skeuo",
+      "form": "icon",
+      "shape": "square",
+      "reference": "video-warehouse",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "screen-cast.png",
+        "sha256": "f49c80c389ed7ae6ef77564dcc01409e0c473284f03a8c7fdef734bb9e73d931",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          61,
+          257,
+          1195,
+          1024
+        ]
+      },
+      "subject": {
+        "core": [
+          82.00000000000001,
+          125.2830687830688,
+          436,
+          364.71693121693124
+        ],
+        "paint": [
+          81.06349206349208,
+          124.65873015873017,
+          436.62433862433863,
+          365.3412698412699
+        ],
+        "transform": [
+          62.95767195767198,
+          45.05555555555557,
+          0.31216931216931215
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 105648,
+        "sha256": "3d05801da422f7d1453099134f42c942637f9a113dedc97047920c3a132255fe",
+        "path": "images/skeuo/v4/icons/screen-cast-square.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 33162,
+        "sha256": "d7eb7ccf7abd885486f2dbd5873483a97dcd11e7c32fc307034cb6051fb9336b",
+        "path": "images/skeuo/v4/thumbnails/screen-cast-square.png"
+      },
+      "review": {
+        "note": "深浅底下核对独立主体和外轮廓，160×90 仍可辨装订环、屏内投屏符号和刷头，96×96 方形及圆形保留支架、波纹与刷柄。",
+        "deviationNote": "电视管家横版相对影视仓基准增宽 10%，保留电视与前置刷头的相对尺度。已检查 160×90 缩略图和外缘。"
+      }
+    },
+    {
+      "id": "screen-cast",
+      "name": "投屏",
+      "nameEn": "Screen Cast",
+      "style": "skeuo",
+      "form": "icon",
+      "shape": "circle",
+      "reference": "video-warehouse",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "screen-cast.png",
+        "sha256": "f49c80c389ed7ae6ef77564dcc01409e0c473284f03a8c7fdef734bb9e73d931",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          61,
+          257,
+          1195,
+          1024
+        ]
+      },
+      "subject": {
+        "core": [
+          82.00000000000001,
+          125.2830687830688,
+          436,
+          364.71693121693124
+        ],
+        "paint": [
+          81.06349206349208,
+          124.65873015873017,
+          436.62433862433863,
+          365.3412698412699
+        ],
+        "transform": [
+          62.95767195767198,
+          45.05555555555557,
+          0.31216931216931215
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 106966,
+        "sha256": "6bcfe23baa66ddb7a147609cc6cae77d9e81a2af985e184850b6f56fc5f5ea64",
+        "path": "images/skeuo/v4/icons/screen-cast-circle.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 34169,
+        "sha256": "a318538e8caca3a5803ae99e4458733703015504c1f4cc254dfb97c02b71ea06",
+        "path": "images/skeuo/v4/thumbnails/screen-cast-circle.png"
+      },
+      "review": {
+        "note": "深浅底下核对独立主体和外轮廓，160×90 仍可辨装订环、屏内投屏符号和刷头，96×96 方形及圆形保留支架、波纹与刷柄。",
+        "deviationNote": "电视管家横版相对影视仓基准增宽 10%，保留电视与前置刷头的相对尺度。已检查 160×90 缩略图和外缘。"
+      }
+    },
+    {
+      "id": "tv-manager",
+      "name": "电视管家",
+      "nameEn": "TV Manager",
+      "style": "skeuo",
+      "form": "icon",
+      "shape": "rectangle",
+      "reference": "video-warehouse",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "tv-manager.png",
+        "sha256": "14f40a5c5d2e8554bad6902b906cbee1de9890d4d9937cab0dcd89c613e75236",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          100,
+          327,
+          1177,
+          1029
+        ]
+      },
+      "subject": {
+        "core": [
+          146.79999999999998,
+          62.337604456824494,
+          569.2,
+          337.66239554317553
+        ],
+        "paint": [
+          145.6233983286908,
+          61.553203342618374,
+          569.9844011142061,
+          338.44679665738164
+        ],
+        "transform": [
+          107.57994428969357,
+          -65.91197771587747,
+          0.3922005571030641
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 720,
+        "height": 405,
+        "bytes": 221489,
+        "sha256": "de16b090118cd5cb3521940b86ffb84cd9fc3860abf4be188664bff21550af31",
+        "path": "images/skeuo/v4/icons/tv-manager-rectangle.png"
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 180,
+        "bytes": 46112,
+        "sha256": "893fab5a560e137d8d26ae730f6f21e02d58b82c00e49001edeb8bcac8703272",
+        "path": "images/skeuo/v4/thumbnails/tv-manager-rectangle.png"
+      },
+      "review": {
+        "note": "深浅底下核对独立主体和外轮廓，160×90 仍可辨装订环、屏内投屏符号和刷头，96×96 方形及圆形保留支架、波纹与刷柄。",
+        "deviationNote": "电视管家横版相对影视仓基准增宽 10%，保留电视与前置刷头的相对尺度。已检查 160×90 缩略图和外缘。"
+      }
+    },
+    {
+      "id": "tv-manager",
+      "name": "电视管家",
+      "nameEn": "TV Manager",
+      "style": "skeuo",
+      "form": "icon",
+      "shape": "square",
+      "reference": "video-warehouse",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "tv-manager.png",
+        "sha256": "14f40a5c5d2e8554bad6902b906cbee1de9890d4d9937cab0dcd89c613e75236",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          100,
+          327,
+          1177,
+          1029
+        ]
+      },
+      "subject": {
+        "core": [
+          74.92000000000002,
+          125.01470752089135,
+          443.08,
+          364.9852924791086
+        ],
+        "paint": [
+          73.89448467966574,
+          124.33103064066852,
+          443.7636768802229,
+          365.6689693593314
+        ],
+        "transform": [
+          40.736155988857945,
+          13.233537604456814,
+          0.3418384401114206
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 130919,
+        "sha256": "87c526c4c220e14dc490890c1b12e5979803bc4c603b86a6efe5a3c9e9ae58d2",
+        "path": "images/skeuo/v4/icons/tv-manager-square.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 38682,
+        "sha256": "d2cc3432b320fd3c8ed88968f1d5840af962fef0a709fbb4fc71bfce49d6ef44",
+        "path": "images/skeuo/v4/thumbnails/tv-manager-square.png"
+      },
+      "review": {
+        "note": "深浅底下核对独立主体和外轮廓，160×90 仍可辨装订环、屏内投屏符号和刷头，96×96 方形及圆形保留支架、波纹与刷柄。",
+        "deviationNote": "电视管家横版相对影视仓基准增宽 10%，保留电视与前置刷头的相对尺度。已检查 160×90 缩略图和外缘。"
+      }
+    },
+    {
+      "id": "tv-manager",
+      "name": "电视管家",
+      "nameEn": "TV Manager",
+      "style": "skeuo",
+      "form": "icon",
+      "shape": "circle",
+      "reference": "video-warehouse",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "tv-manager.png",
+        "sha256": "14f40a5c5d2e8554bad6902b906cbee1de9890d4d9937cab0dcd89c613e75236",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          100,
+          327,
+          1177,
+          1029
+        ]
+      },
+      "subject": {
+        "core": [
+          74.92000000000002,
+          125.01470752089135,
+          443.08,
+          364.9852924791086
+        ],
+        "paint": [
+          73.89448467966574,
+          124.33103064066852,
+          443.7636768802229,
+          365.6689693593314
+        ],
+        "transform": [
+          40.736155988857945,
+          13.233537604456814,
+          0.3418384401114206
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 131511,
+        "sha256": "1bd19024847a8c8d5d702321103e3860606e0ebb4f7fb5090bf3dca7a814c7f5",
+        "path": "images/skeuo/v4/icons/tv-manager-circle.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 39403,
+        "sha256": "eabdc7298a6ebb44b9f312cbe54221a6ec8971740638e66dbfcf3c4aa8a87b50",
+        "path": "images/skeuo/v4/thumbnails/tv-manager-circle.png"
+      },
+      "review": {
+        "note": "深浅底下核对独立主体和外轮廓，160×90 仍可辨装订环、屏内投屏符号和刷头，96×96 方形及圆形保留支架、波纹与刷柄。",
+        "deviationNote": "电视管家横版相对影视仓基准增宽 10%，保留电视与前置刷头的相对尺度。已检查 160×90 缩略图和外缘。"
+      }
+    },
+    {
+      "id": "karaoke",
+      "name": "K歌",
+      "nameEn": "Karaoke",
+      "style": "apple",
+      "form": "icon",
+      "shape": "rectangle",
+      "reference": "super-live",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "apple-karaoke-layer.png",
+        "sha256": "3c6f42d2f680159385393fad318780a4cd2dac8eac21fd4368bb5e86daab85da",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          191,
+          145,
+          1050,
+          1083
+        ]
+      },
+      "subject": {
+        "core": [
+          212.87121535181237,
+          54.79999999999999,
+          497.1287846481876,
+          365.2
+        ],
+        "paint": [
+          203.936460554371,
+          52.48358208955223,
+          507.3872068230277,
+          382.0767590618337
+        ],
+        "transform": [
+          149.66609808102345,
+          6.817057569296367,
+          0.33091684434968016
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 720,
+        "height": 405,
+        "bytes": 157100,
+        "sha256": "8eaa7093ff4977cf97ac546ec7c1b028ed15e2c1f090fee793fcb7a7729f3212",
+        "path": "images/apple/v9/icons/karaoke-rectangle.png"
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 180,
+        "bytes": 28382,
+        "sha256": "f157cd5572c19e44b28fe19c4d4dcf9533c39d974d468ece8b601ca4881e9ce9",
+        "path": "images/apple/v9/thumbnails/karaoke-rectangle.png"
+      },
+      "review": {
+        "note": "K歌的珍珠白话筒和红色开关在红底上清晰，皮皮狗的垂耳、浅色脸颊与底板分开，剧迷的蓝色场记板保留板间空隙和白色播放键。三种形状在深浅底下均无裁切，缩至 160×90 和 96×96 仍可辨识。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "karaoke",
+      "name": "K歌",
+      "nameEn": "Karaoke",
+      "style": "apple",
+      "form": "icon",
+      "shape": "square",
+      "reference": "super-live",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "apple-karaoke-layer.png",
+        "sha256": "3c6f42d2f680159385393fad318780a4cd2dac8eac21fd4368bb5e86daab85da",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          191,
+          145,
+          1050,
+          1083
+        ]
+      },
+      "subject": {
+        "core": [
+          98.88784381663113,
+          95.85250000000002,
+          404.1121561833689,
+          429.1475
+        ],
+        "paint": [
+          89.29406449893389,
+          93.36522388059703,
+          415.1272361407249,
+          447.2690831556503
+        ],
+        "transform": [
+          31.020738272921108,
+          44.33035181236676,
+          0.35532515991471214
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 96480,
+        "sha256": "43d7f536e486b9066cba876e4aeb32efcfd1b637db7aefa4b7fbf0d650f321e2",
+        "path": "images/apple/v9/icons/karaoke-square.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 28710,
+        "sha256": "abf412088022171eb613da3c135f5b88c582a1dc7c9211975e95e6aabaec86a1",
+        "path": "images/apple/v9/thumbnails/karaoke-square.png"
+      },
+      "review": {
+        "note": "K歌的珍珠白话筒和红色开关在红底上清晰，皮皮狗的垂耳、浅色脸颊与底板分开，剧迷的蓝色场记板保留板间空隙和白色播放键。三种形状在深浅底下均无裁切，缩至 160×90 和 96×96 仍可辨识。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "karaoke",
+      "name": "K歌",
+      "nameEn": "Karaoke",
+      "style": "apple",
+      "form": "icon",
+      "shape": "circle",
+      "reference": "super-live",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "apple-karaoke-layer.png",
+        "sha256": "3c6f42d2f680159385393fad318780a4cd2dac8eac21fd4368bb5e86daab85da",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          191,
+          145,
+          1050,
+          1083
+        ]
+      },
+      "subject": {
+        "core": [
+          98.88784381663113,
+          95.85250000000002,
+          404.1121561833689,
+          429.1475
+        ],
+        "paint": [
+          89.29406449893389,
+          93.36522388059703,
+          415.1272361407249,
+          447.2690831556503
+        ],
+        "transform": [
+          31.020738272921108,
+          44.33035181236676,
+          0.35532515991471214
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 97135,
+        "sha256": "cb9baf604dc9a00858fe59677bcf856eaa07754b808dadfa65dc2215504e3eb4",
+        "path": "images/apple/v9/icons/karaoke-circle.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 29368,
+        "sha256": "6a7bbdd9b47ba527366f56c1c2a5f2c6a584a4806be9af9cd3883ed11cfcc6f0",
+        "path": "images/apple/v9/thumbnails/karaoke-circle.png"
+      },
+      "review": {
+        "note": "K歌的珍珠白话筒和红色开关在红底上清晰，皮皮狗的垂耳、浅色脸颊与底板分开，剧迷的蓝色场记板保留板间空隙和白色播放键。三种形状在深浅底下均无裁切，缩至 160×90 和 96×96 仍可辨识。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "pipigou",
+      "name": "皮皮狗",
+      "nameEn": "Pipigou",
+      "style": "apple",
+      "form": "icon",
+      "shape": "rectangle",
+      "reference": "clash",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "apple-pipigou-layer.png",
+        "sha256": "6389b48de1491d9a83665b73d5efea4767cde09cd3a49fbfb60223fa9cc44688",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          112,
+          255,
+          1134,
+          1005
+        ]
+      },
+      "subject": {
+        "core": [
+          186.991,
+          79.23801369863014,
+          527.009,
+          328.7619863013698
+        ],
+        "paint": [
+          177.6754383561644,
+          76.24372602739727,
+          536.3245616438355,
+          345.7296164383562
+        ],
+        "transform": [
+          149.72875342465755,
+          -5.600136986301351,
+          0.33269863013698625
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 720,
+        "height": 405,
+        "bytes": 148754,
+        "sha256": "ea7652517c2c75b8349146da7c3ba8b181f2cc0c45cf62b340b943f7544eaefb",
+        "path": "images/apple/v9/icons/pipigou-rectangle.png"
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 180,
+        "bytes": 30865,
+        "sha256": "0064c078a6a8ecd20f55b55fb5bc0270d87b5d025453c97c745577df53b441a4",
+        "path": "images/apple/v9/thumbnails/pipigou-rectangle.png"
+      },
+      "review": {
+        "note": "K歌的珍珠白话筒和红色开关在红底上清晰，皮皮狗的垂耳、浅色脸颊与底板分开，剧迷的蓝色场记板保留板间空隙和白色播放键。三种形状在深浅底下均无裁切，缩至 160×90 和 96×96 仍可辨识。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "pipigou",
+      "name": "皮皮狗",
+      "nameEn": "Pipigou",
+      "style": "apple",
+      "form": "icon",
+      "shape": "square",
+      "reference": "clash",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "apple-pipigou-layer.png",
+        "sha256": "6389b48de1491d9a83665b73d5efea4767cde09cd3a49fbfb60223fa9cc44688",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          112,
+          255,
+          1134,
+          1005
+        ]
+      },
+      "subject": {
+        "core": [
+          64.04500000000002,
+          111.39897260273973,
+          449.955,
+          394.6010273972603
+        ],
+        "paint": [
+          53.47212328767126,
+          108.00054794520548,
+          460.52787671232875,
+          413.85876712328763
+        ],
+        "transform": [
+          21.75349315068496,
+          15.110273972602755,
+          0.37760273972602737
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 135320,
+        "sha256": "f45b1ee34d2ce4cb117109276c2921472bb3ca21d09336dd4663b02154a44b76",
+        "path": "images/apple/v9/icons/pipigou-square.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 41557,
+        "sha256": "052a3fd381aa9c2645474329530a79cb6b490853c201dc01c1a5ad93ec72b9ea",
+        "path": "images/apple/v9/thumbnails/pipigou-square.png"
+      },
+      "review": {
+        "note": "K歌的珍珠白话筒和红色开关在红底上清晰，皮皮狗的垂耳、浅色脸颊与底板分开，剧迷的蓝色场记板保留板间空隙和白色播放键。三种形状在深浅底下均无裁切，缩至 160×90 和 96×96 仍可辨识。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "pipigou",
+      "name": "皮皮狗",
+      "nameEn": "Pipigou",
+      "style": "apple",
+      "form": "icon",
+      "shape": "circle",
+      "reference": "clash",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "apple-pipigou-layer.png",
+        "sha256": "6389b48de1491d9a83665b73d5efea4767cde09cd3a49fbfb60223fa9cc44688",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          112,
+          255,
+          1134,
+          1005
+        ]
+      },
+      "subject": {
+        "core": [
+          64.04500000000002,
+          111.39897260273973,
+          449.955,
+          394.6010273972603
+        ],
+        "paint": [
+          53.47212328767126,
+          108.00054794520548,
+          460.52787671232875,
+          413.85876712328763
+        ],
+        "transform": [
+          21.75349315068496,
+          15.110273972602755,
+          0.37760273972602737
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 135612,
+        "sha256": "f739657debd1c69cadb8400bba11130619fef3bee51933abaa68d623f4ad699e",
+        "path": "images/apple/v9/icons/pipigou-circle.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 42153,
+        "sha256": "27082072b2dbed2e8151841dc829f5d448824c8d97f38c8a55c6f955798df289",
+        "path": "images/apple/v9/thumbnails/pipigou-circle.png"
+      },
+      "review": {
+        "note": "K歌的珍珠白话筒和红色开关在红底上清晰，皮皮狗的垂耳、浅色脸颊与底板分开，剧迷的蓝色场记板保留板间空隙和白色播放键。三种形状在深浅底下均无裁切，缩至 160×90 和 96×96 仍可辨识。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "jumi",
+      "name": "剧迷",
+      "nameEn": "Jumi",
+      "style": "apple",
+      "form": "icon",
+      "shape": "rectangle",
+      "reference": "super-live",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "apple-jumi-layer.png",
+        "sha256": "efdbf06a15d9e2725c58a23cefe472bf8d45f07ab31a8b750540de8e34e1124f",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          176,
+          178,
+          1065,
+          1079
+        ]
+      },
+      "subject": {
+        "core": [
+          207.65638179800223,
+          41.599999999999994,
+          512.3436182019977,
+          350.4
+        ],
+        "paint": [
+          200.11631520532742,
+          40.571809100998884,
+          522.9682574916759,
+          380.9029966703663
+        ],
+        "transform": [
+          147.3358490566038,
+          -19.405993340732522,
+          0.3427302996670366
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 720,
+        "height": 405,
+        "bytes": 198225,
+        "sha256": "f5632aec7fd082a2e7babe1d99e5c2a78fde0b4a0d70b0ea026c28587b27add7",
+        "path": "images/apple/v9/icons/jumi-rectangle.png"
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 180,
+        "bytes": 39158,
+        "sha256": "6243beeca50f276b1b3475240584785d7d82c408f5116ef80a36e55a59dc76ed",
+        "path": "images/apple/v9/thumbnails/jumi-rectangle.png"
+      },
+      "review": {
+        "note": "K歌的珍珠白话筒和红色开关在红底上清晰，皮皮狗的垂耳、浅色脸颊与底板分开，剧迷的蓝色场记板保留板间空隙和白色播放键。三种形状在深浅底下均无裁切，缩至 160×90 和 96×96 仍可辨识。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "jumi",
+      "name": "剧迷",
+      "nameEn": "Jumi",
+      "style": "apple",
+      "form": "icon",
+      "shape": "square",
+      "reference": "super-live",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "apple-jumi-layer.png",
+        "sha256": "efdbf06a15d9e2725c58a23cefe472bf8d45f07ab31a8b750540de8e34e1124f",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          176,
+          178,
+          1065,
+          1079
+        ]
+      },
+      "subject": {
+        "core": [
+          92.07200055493897,
+          80.85250000000002,
+          420.927999445061,
+          414.14750000000004
+        ],
+        "paint": [
+          83.93383185349613,
+          79.74274972253053,
+          432.3954189789123,
+          447.0700915649278
+        ],
+        "transform": [
+          26.966650943396246,
+          15.007316870144308,
+          0.36991675915649275
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 166745,
+        "sha256": "254b9cfe5227aa0d1d503cf2933ffaa5c32231cc7a811ff2c4a22c89a5d87f68",
+        "path": "images/apple/v9/icons/jumi-square.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 50389,
+        "sha256": "9fb51979e6613feda9a79a9fa05f19344a5d260f4b57126bc588bdc6035c872e",
+        "path": "images/apple/v9/thumbnails/jumi-square.png"
+      },
+      "review": {
+        "note": "K歌的珍珠白话筒和红色开关在红底上清晰，皮皮狗的垂耳、浅色脸颊与底板分开，剧迷的蓝色场记板保留板间空隙和白色播放键。三种形状在深浅底下均无裁切，缩至 160×90 和 96×96 仍可辨识。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "jumi",
+      "name": "剧迷",
+      "nameEn": "Jumi",
+      "style": "apple",
+      "form": "icon",
+      "shape": "circle",
+      "reference": "super-live",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "apple-jumi-layer.png",
+        "sha256": "efdbf06a15d9e2725c58a23cefe472bf8d45f07ab31a8b750540de8e34e1124f",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          176,
+          178,
+          1065,
+          1079
+        ]
+      },
+      "subject": {
+        "core": [
+          92.07200055493897,
+          80.85250000000002,
+          420.927999445061,
+          414.14750000000004
+        ],
+        "paint": [
+          83.93383185349613,
+          79.74274972253053,
+          432.3954189789123,
+          447.0700915649278
+        ],
+        "transform": [
+          26.966650943396246,
+          15.007316870144308,
+          0.36991675915649275
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 165753,
+        "sha256": "79a3160cdf8f40a8bfcfa4503d5518ea2a46859fe3d0feec47f777fbd47aea0f",
+        "path": "images/apple/v9/icons/jumi-circle.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 50428,
+        "sha256": "3f3f8fdb1f4c801b076bb35b84d6a10b9c2836db895daf0a52ffb8b801536c96",
+        "path": "images/apple/v9/thumbnails/jumi-circle.png"
+      },
+      "review": {
+        "note": "K歌的珍珠白话筒和红色开关在红底上清晰，皮皮狗的垂耳、浅色脸颊与底板分开，剧迷的蓝色场记板保留板间空隙和白色播放键。三种形状在深浅底下均无裁切，缩至 160×90 和 96×96 仍可辨识。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "karaoke",
+      "name": "K歌",
+      "nameEn": "Karaoke",
+      "style": "skeuo",
+      "form": "icon",
+      "shape": "rectangle",
+      "reference": "honey-video",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "skeuo-karaoke.png",
+        "sha256": "25061f990fd15d9d3a5c59edbed30d1af6c69011d1fcded11d7cba0a51fa86d4",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          149,
+          101,
+          1117,
+          1174
+        ]
+      },
+      "subject": {
+        "core": [
+          215.77017707362538,
+          45.80000000000001,
+          510.2298229263746,
+          372.2
+        ],
+        "paint": [
+          215.1617893755825,
+          45.49580615097858,
+          510.83821062441757,
+          372.80838769804285
+        ],
+        "transform": [
+          170.44529356943153,
+          15.07642124883506,
+          0.3041938490214352
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 720,
+        "height": 405,
+        "bytes": 212174,
+        "sha256": "4e2ae9aa9324027044abc510df1fe6c0aa7fce739b50057a9b38f3de7a3a5794",
+        "path": "images/skeuo/v5/icons/karaoke-rectangle.png"
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 180,
+        "bytes": 38993,
+        "sha256": "473b7cf8be5560226f93042b4ffb27fdae3b7240d44443ba8ae47c2580319acb",
+        "path": "images/skeuo/v5/thumbnails/karaoke-rectangle.png"
+      },
+      "review": {
+        "note": "K歌的金属网罩和红漆握柄、皮皮狗的绒面垂耳和舌头、剧迷的黄铜铰链和深蓝场记板在三种轮廓内均完整。深浅底边缘干净，160×90 和 96×96 下主体和播放键清楚。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "karaoke",
+      "name": "K歌",
+      "nameEn": "Karaoke",
+      "style": "skeuo",
+      "form": "icon",
+      "shape": "square",
+      "reference": "honey-video",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "skeuo-karaoke.png",
+        "sha256": "25061f990fd15d9d3a5c59edbed30d1af6c69011d1fcded11d7cba0a51fa86d4",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          149,
+          101,
+          1117,
+          1174
+        ]
+      },
+      "subject": {
+        "core": [
+          102.2490587138863,
+          87.68,
+          407.75094128611363,
+          426.31999999999994
+        ],
+        "paint": [
+          101.61785647716681,
+          87.36439888164027,
+          408.3821435228332,
+          426.9512022367195
+        ],
+        "transform": [
+          55.22449207828518,
+          55.80428704566637,
+          0.31560111835973903
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 140923,
+        "sha256": "7389af6c481e17a7eefa43e4832fce32a0d3d0aa7213304f40869da556a57e81",
+        "path": "images/skeuo/v5/icons/karaoke-square.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 38993,
+        "sha256": "93507cee9a03164e9124ac97e184134f66495622162210dd63178aac88883fc4",
+        "path": "images/skeuo/v5/thumbnails/karaoke-square.png"
+      },
+      "review": {
+        "note": "K歌的金属网罩和红漆握柄、皮皮狗的绒面垂耳和舌头、剧迷的黄铜铰链和深蓝场记板在三种轮廓内均完整。深浅底边缘干净，160×90 和 96×96 下主体和播放键清楚。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "karaoke",
+      "name": "K歌",
+      "nameEn": "Karaoke",
+      "style": "skeuo",
+      "form": "icon",
+      "shape": "circle",
+      "reference": "honey-video",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "skeuo-karaoke.png",
+        "sha256": "25061f990fd15d9d3a5c59edbed30d1af6c69011d1fcded11d7cba0a51fa86d4",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          149,
+          101,
+          1117,
+          1174
+        ]
+      },
+      "subject": {
+        "core": [
+          102.2490587138863,
+          87.68,
+          407.75094128611363,
+          426.31999999999994
+        ],
+        "paint": [
+          101.61785647716681,
+          87.36439888164027,
+          408.3821435228332,
+          426.9512022367195
+        ],
+        "transform": [
+          55.22449207828518,
+          55.80428704566637,
+          0.31560111835973903
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 141226,
+        "sha256": "685ebfbc7d318097c9f8bd3773e66ba0cd6278ef9b80878aa7ef14883148f8fc",
+        "path": "images/skeuo/v5/icons/karaoke-circle.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 39716,
+        "sha256": "0e26b123e80b8784e28a8ad91755ac17538cf1689500718e5a405934d94f6c13",
+        "path": "images/skeuo/v5/thumbnails/karaoke-circle.png"
+      },
+      "review": {
+        "note": "K歌的金属网罩和红漆握柄、皮皮狗的绒面垂耳和舌头、剧迷的黄铜铰链和深蓝场记板在三种轮廓内均完整。深浅底边缘干净，160×90 和 96×96 下主体和播放键清楚。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "pipigou",
+      "name": "皮皮狗",
+      "nameEn": "Pipigou",
+      "style": "skeuo",
+      "form": "icon",
+      "shape": "rectangle",
+      "reference": "clash",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "skeuo-pipigou.png",
+        "sha256": "6d86ff8c3d48df2e105a074d1e5ed82a67858cde6ad5086ebae02dab74750610",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          53,
+          187,
+          1203,
+          1041
+        ]
+      },
+      "subject": {
+        "core": [
+          190.73999999999998,
+          79.53387826086956,
+          523.26,
+          326.4661217391305
+        ],
+        "paint": [
+          190.45085217391303,
+          78.95558260869564,
+          523.5491478260869,
+          327.04441739130436
+        ],
+        "transform": [
+          175.4151652173913,
+          25.46323478260868,
+          0.28914782608695655
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 720,
+        "height": 405,
+        "bytes": 249637,
+        "sha256": "9e1d5e78545fc96bf0090488cf574e52f1554d4e4ebb152c962ac8d0440fbd35",
+        "path": "images/skeuo/v5/icons/pipigou-rectangle.png"
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 180,
+        "bytes": 42197,
+        "sha256": "a1efee94153e644e20aab621bbf47e34f96cfc083313b23e5bfc012cd3235554",
+        "path": "images/skeuo/v5/thumbnails/pipigou-rectangle.png"
+      },
+      "review": {
+        "note": "K歌的金属网罩和红漆握柄、皮皮狗的绒面垂耳和舌头、剧迷的黄铜铰链和深蓝场记板在三种轮廓内均完整。深浅底边缘干净，160×90 和 96×96 下主体和播放键清楚。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "pipigou",
+      "name": "皮皮狗",
+      "nameEn": "Pipigou",
+      "style": "skeuo",
+      "form": "icon",
+      "shape": "square",
+      "reference": "clash",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "skeuo-pipigou.png",
+        "sha256": "6d86ff8c3d48df2e105a074d1e5ed82a67858cde6ad5086ebae02dab74750610",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          53,
+          187,
+          1203,
+          1041
+        ]
+      },
+      "subject": {
+        "core": [
+          66.30000000000001,
+          112.8697391304348,
+          443.7,
+          393.13026086956523
+        ],
+        "paint": [
+          65.97182608695653,
+          112.21339130434782,
+          444.0281739130435,
+          393.78660869565215
+        ],
+        "transform": [
+          48.906782608695664,
+          51.50121739130435,
+          0.32817391304347826
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 209408,
+        "sha256": "e169fafc67c716445c02740e72d02d9436b7cbeb143c355a799d76965f7a8d0e",
+        "path": "images/skeuo/v5/icons/pipigou-square.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 54002,
+        "sha256": "cde1cccaa227bdb0cc50767d2225342e6e29128acb6393041e6fc5d1635b7030",
+        "path": "images/skeuo/v5/thumbnails/pipigou-square.png"
+      },
+      "review": {
+        "note": "K歌的金属网罩和红漆握柄、皮皮狗的绒面垂耳和舌头、剧迷的黄铜铰链和深蓝场记板在三种轮廓内均完整。深浅底边缘干净，160×90 和 96×96 下主体和播放键清楚。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "pipigou",
+      "name": "皮皮狗",
+      "nameEn": "Pipigou",
+      "style": "skeuo",
+      "form": "icon",
+      "shape": "circle",
+      "reference": "clash",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "skeuo-pipigou.png",
+        "sha256": "6d86ff8c3d48df2e105a074d1e5ed82a67858cde6ad5086ebae02dab74750610",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          53,
+          187,
+          1203,
+          1041
+        ]
+      },
+      "subject": {
+        "core": [
+          66.30000000000001,
+          112.8697391304348,
+          443.7,
+          393.13026086956523
+        ],
+        "paint": [
+          65.97182608695653,
+          112.21339130434782,
+          444.0281739130435,
+          393.78660869565215
+        ],
+        "transform": [
+          48.906782608695664,
+          51.50121739130435,
+          0.32817391304347826
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 209626,
+        "sha256": "e01f85eabd68354e340caf408eeab26ae0a4ad4faa5222217ffac9bc5403e0c7",
+        "path": "images/skeuo/v5/icons/pipigou-circle.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 54616,
+        "sha256": "63279228ff97c5a37ae864369767125b8c6778233ed2271c5af99edce735cc9f",
+        "path": "images/skeuo/v5/thumbnails/pipigou-circle.png"
+      },
+      "review": {
+        "note": "K歌的金属网罩和红漆握柄、皮皮狗的绒面垂耳和舌头、剧迷的黄铜铰链和深蓝场记板在三种轮廓内均完整。深浅底边缘干净，160×90 和 96×96 下主体和播放键清楚。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "jumi",
+      "name": "剧迷",
+      "nameEn": "Jumi",
+      "style": "skeuo",
+      "form": "icon",
+      "shape": "rectangle",
+      "reference": "honey-video",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "skeuo-jumi.png",
+        "sha256": "7424092c2e6dec678a065a2d17cbe1bb08214c3c4c89387cfb1e2200d96cff7d",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          123,
+          136,
+          1131,
+          1119
+        ]
+      },
+      "subject": {
+        "core": [
+          201.60000000000002,
+          51.52857142857142,
+          518.4,
+          360.47142857142853
+        ],
+        "paint": [
+          200.9714285714286,
+          51.21428571428571,
+          519.0285714285715,
+          361.09999999999997
+        ],
+        "transform": [
+          162.94285714285715,
+          8.785714285714278,
+          0.3142857142857143
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 720,
+        "height": 405,
+        "bytes": 224110,
+        "sha256": "f17613bf41ca78e4dda0d093e9f068645af6c9d77adf8daa8baad1e6f3e0cb9b",
+        "path": "images/skeuo/v5/icons/jumi-rectangle.png"
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 180,
+        "bytes": 40326,
+        "sha256": "b88092959621690fb06b9e39ab53c1190965bd8462ff0791bf82f2e3e53e9cd7",
+        "path": "images/skeuo/v5/thumbnails/jumi-rectangle.png"
+      },
+      "review": {
+        "note": "K歌的金属网罩和红漆握柄、皮皮狗的绒面垂耳和舌头、剧迷的黄铜铰链和深蓝场记板在三种轮廓内均完整。深浅底边缘干净，160×90 和 96×96 下主体和播放键清楚。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "jumi",
+      "name": "剧迷",
+      "nameEn": "Jumi",
+      "style": "skeuo",
+      "form": "icon",
+      "shape": "square",
+      "reference": "honey-video",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "skeuo-jumi.png",
+        "sha256": "7424092c2e6dec678a065a2d17cbe1bb08214c3c4c89387cfb1e2200d96cff7d",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          123,
+          136,
+          1131,
+          1119
+        ]
+      },
+      "subject": {
+        "core": [
+          91.66,
+          91.73589285714286,
+          420.34000000000003,
+          412.26410714285714
+        ],
+        "paint": [
+          91.00785714285715,
+          91.40982142857143,
+          420.9921428571429,
+          412.91625
+        ],
+        "transform": [
+          51.55321428571429,
+          47.39017857142858,
+          0.32607142857142857
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 161430,
+        "sha256": "16cb2fb16d16c85cd4a97ad6b9d8cfc0e96f9a92bfee181e8dc33c1820218aa8",
+        "path": "images/skeuo/v5/icons/jumi-square.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 45459,
+        "sha256": "329e5d750656e9d647fcf4ec044ad67b0f9b7728af127421df7f996005dee756",
+        "path": "images/skeuo/v5/thumbnails/jumi-square.png"
+      },
+      "review": {
+        "note": "K歌的金属网罩和红漆握柄、皮皮狗的绒面垂耳和舌头、剧迷的黄铜铰链和深蓝场记板在三种轮廓内均完整。深浅底边缘干净，160×90 和 96×96 下主体和播放键清楚。",
+        "deviationNote": ""
+      }
+    },
+    {
+      "id": "jumi",
+      "name": "剧迷",
+      "nameEn": "Jumi",
+      "style": "skeuo",
+      "form": "icon",
+      "shape": "circle",
+      "reference": "honey-video",
+      "exporter": "quiettv-design-1",
+      "profileSha256": "0abc5aa78cafe02d7fb946f34f44eec2a46366d100939a73d62c7fdf365270f3",
+      "foreground": {
+        "file": "skeuo-jumi.png",
+        "sha256": "7424092c2e6dec678a065a2d17cbe1bb08214c3c4c89387cfb1e2200d96cff7d",
+        "width": 1254,
+        "height": 1254,
+        "core": [
+          123,
+          136,
+          1131,
+          1119
+        ]
+      },
+      "subject": {
+        "core": [
+          91.66,
+          91.73589285714286,
+          420.34000000000003,
+          412.26410714285714
+        ],
+        "paint": [
+          91.00785714285715,
+          91.40982142857143,
+          420.9921428571429,
+          412.91625
+        ],
+        "transform": [
+          51.55321428571429,
+          47.39017857142858,
+          0.32607142857142857
+        ],
+        "clippedPixels": 0
+      },
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bytes": 161388,
+        "sha256": "76110bf00f603fffdd407d90b2477276aca0dcfe656e24494358390a9458bc96",
+        "path": "images/skeuo/v5/icons/jumi-circle.png"
+      },
+      "thumbnail": {
+        "width": 256,
+        "height": 256,
+        "bytes": 46156,
+        "sha256": "c7f549ee8864c8bf00e1c67e02024e47f29fd21e437e371091b21ad85c713ac6",
+        "path": "images/skeuo/v5/thumbnails/jumi-circle.png"
+      },
+      "review": {
+        "note": "K歌的金属网罩和红漆握柄、皮皮狗的绒面垂耳和舌头、剧迷的黄铜铰链和深蓝场记板在三种轮廓内均完整。深浅底边缘干净，160×90 和 96×96 下主体和播放键清楚。",
+        "deviationNote": ""
+      }
+    }
+  ]
+}
