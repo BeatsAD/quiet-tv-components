@@ -1,29 +1,29 @@
 {
   "schema_version": 1,
-  "revision": 20261223000001,
-  "content_date": "2026-12-23",
+  "revision": 20261224000001,
+  "content_date": "2026-12-24",
   "timezone": "Asia/Shanghai",
-  "published_at": "2026-12-20T08:58:23.581171+08:00",
+  "published_at": "2026-12-21T09:34:53.918706+08:00",
   "movie": {
     "provider": "tmdb",
-    "id": 9502,
-    "title": "功夫熊猫",
-    "year": 2008,
-    "overview": "好食懒做的熊猫阿宝，一直醉心中国功夫，一次误打误撞竟然被认定为传说中的武林高手──龙战士，奉命去对付刚逃狱的魔头大豹！一代宗师施福大师因而要面对人生最大的挑战──如何在迫切的时间内，将拥有一身豪华臀、麒麟臂、肚腩肉、不能看也不能打的大熊猫，训练成为名震江湖的功夫大师？",
-    "summary": "好食懒做的熊猫阿宝，一直醉心中国功夫，一次误打误撞竟然被认定为传说中的武林高手──龙战士，奉命去对付刚逃狱的魔头大豹！",
+    "id": 234,
+    "title": "卡里加里博士的小屋",
+    "year": 1920,
+    "overview": "德国小镇，面目狰狞的卡里加里博士（沃纳·克劳斯 Werner Krauss饰）终于获准表演催眠术。大学生弗朗西斯（弗里德里希·费赫尔 Friedrich Feher饰）和艾伦（汉斯·海因里希 Hans Heinrich von Twardowski饰）也来观看。疯狂的卡里加里博士向众人展示他是如何催眠和控制他的搭档凯撒（康拉德·韦特 Conrad Veidt饰），并向众人宣布：凯撒可以回答大家提出的所有问题。好奇的艾伦问道：我能活多久？病态的凯撒回答：活到明天凌晨。弗朗西斯并不相信，可艾伦却是满脸惊恐。随之，艾伦真的被杀害了。弗朗西斯把消息告诉了好朋友珍妮（丽尔·达戈沃 Lil Dagover饰）和她的医生父亲。他们展开了多方追捕，可惊人的秘密却丝丝入扣，到底谁才是真正的凶手？ 本片是世界电影史上被谈论得最多的影片之一，是德国表现主义电影的里程碑之作。影片以其怪诞的表现主义风格，成为以后西方恐怖片为之效仿的鼻祖。1958年本片在比利时布鲁塞尔由26个国家117位电影史家评选为“世界电影12佳作”的第12名。",
+    "summary": "德国小镇，面目狰狞的卡里加里博士（沃纳·克劳斯 Werner Krauss饰）终于获准表演催眠术。",
     "text_locale": "zh-CN",
     "rating": {
       "provider": "TMDB",
-      "value": 7.3,
-      "vote_count": 13320
+      "value": 7.9,
+      "vote_count": 1879
     },
-    "source_url": "https://www.themoviedb.org/movie/9502"
+    "source_url": "https://www.themoviedb.org/movie/234"
   },
   "image": {
-    "path": "images/9502/d0ba91f9f7cceb3ede8219b73e0868e111d86103b6492de51c20f687d00f6fd0.jpg",
+    "path": "images/234/0bed9c14bd9bdf8ab19f55e223a0429ce7adb95c0b8dc7f4e2b92113f35818cd.jpg",
     "width": 1920,
     "height": 1080,
-    "bytes": 209305,
-    "sha256": "d0ba91f9f7cceb3ede8219b73e0868e111d86103b6492de51c20f687d00f6fd0"
+    "bytes": 297086,
+    "sha256": "0bed9c14bd9bdf8ab19f55e223a0429ce7adb95c0b8dc7f4e2b92113f35818cd"
   }
 }

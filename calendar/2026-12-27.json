@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "revision": 20261227000001,
+  "content_date": "2026-12-27",
+  "timezone": "Asia/Shanghai",
+  "published_at": "2026-12-24T01:36:14.199885+08:00",
+  "movie": {
+    "provider": "tmdb",
+    "id": 157336,
+    "title": "星际穿越",
+    "year": 2014,
+    "overview": "一支先驱者团队肩负人类历史上最重要的使命。前飞行员、如今务农的库珀不得不离开家人和濒临崩溃的地球，率领探险队前往银河系之外，寻找人类在星辰间延续未来的可能。",
+    "summary": "一支先驱者团队肩负人类历史上最重要的使命。前飞行员、如今务农的库珀不得不离开家人和濒临崩溃的地球，率领探险队前往银河系之外，寻找人类在星辰间延续未来的可能。",
+    "text_locale": "zh-CN",
+    "rating": {
+      "provider": "TMDB",
+      "value": 8.5,
+      "vote_count": 42382
+    },
+    "source_url": "https://www.themoviedb.org/movie/157336"
+  },
+  "image": {
+    "path": "images/157336/869c109e296bb096509d9b45be4d1539d7c3bd7222b35f55abd020a1970a386d.jpg",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 290047,
+    "sha256": "869c109e296bb096509d9b45be4d1539d7c3bd7222b35f55abd020a1970a386d"
+  }
+}
