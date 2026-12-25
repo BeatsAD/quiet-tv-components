@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "revision": 20261229000001,
+  "content_date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "published_at": "2026-12-26T01:24:52.414635+08:00",
+  "movie": {
+    "provider": "tmdb",
+    "id": 1300968,
+    "title": "饥饿游戏：收获日出",
+    "year": 2026,
+    "overview": "故事设定在《饥饿游戏》事件发生前24年。第十二区少年海姆伊奇·阿伯纳西入选第50届饥饿游戏，亦称第二次四分区叛乱纪念赛。在这场参赛人数翻倍的残酷竞赛中，他与其他贡品结盟，试图挑战斯诺总统对国会区的统治。改编自苏珊·柯林斯的同名小说。",
+    "summary": "故事设定在《饥饿游戏》事件发生前24年。第十二区少年海姆伊奇·阿伯纳西入选第50届饥饿游戏，亦称第二次四分区叛乱纪念赛。",
+    "text_locale": "zh-CN",
+    "rating": {
+      "provider": "TMDB",
+      "value": 7.6,
+      "vote_count": 811
+    },
+    "source_url": "https://www.themoviedb.org/movie/1300968"
+  },
+  "image": {
+    "path": "images/1300968/c8d5c054f0a4fbf8d0785c1581f97376211fc822d94e5dfcd8e970cd7904f1f0.jpg",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 761035,
+    "sha256": "c8d5c054f0a4fbf8d0785c1581f97376211fc822d94e5dfcd8e970cd7904f1f0"
+  }
+}
