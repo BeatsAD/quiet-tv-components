@@ -1,29 +1,29 @@
 {
   "schema_version": 1,
-  "revision": 20261226000001,
-  "content_date": "2026-12-26",
+  "revision": 20261227000001,
+  "content_date": "2026-12-27",
   "timezone": "Asia/Shanghai",
-  "published_at": "2026-12-23T01:42:49.437668+08:00",
+  "published_at": "2026-12-24T01:36:14.199885+08:00",
   "movie": {
     "provider": "tmdb",
-    "id": 24,
-    "title": "杀死比尔",
-    "year": 2003,
-    "overview": "这是一部令人眼花缭乱，绝对能带给您感官刺激的动作电影。一个新娘（乌玛•瑟曼Uma Thurman饰）在自己的婚礼上遭到了暗杀，婚礼瞬间变成了一片狼籍的红色。幸运的是，新娘并没有就此消失，而是在四年后苏醒过来，并且接受了高强度的各种各样的武术训练，开始踏上了自己的复仇之路，在世界各地寻找给自己带来灾难的人。当然，她也遇到了许多阻碍。日本杀手（刘玉玲饰）就是其中之一。这场红色的复仇之路究竟伸向何处，又有多曲折呢？",
-    "summary": "这是一部令人眼花缭乱，绝对能带给您感官刺激的动作电影。一个新娘（乌玛•瑟曼Uma Thurman饰）在自己的婚礼上遭到了暗杀，婚礼瞬间变成了一片狼籍的红色。",
+    "id": 157336,
+    "title": "星际穿越",
+    "year": 2014,
+    "overview": "一支先驱者团队肩负人类历史上最重要的使命。前飞行员、如今务农的库珀不得不离开家人和濒临崩溃的地球，率领探险队前往银河系之外，寻找人类在星辰间延续未来的可能。",
+    "summary": "一支先驱者团队肩负人类历史上最重要的使命。前飞行员、如今务农的库珀不得不离开家人和濒临崩溃的地球，率领探险队前往银河系之外，寻找人类在星辰间延续未来的可能。",
     "text_locale": "zh-CN",
     "rating": {
       "provider": "TMDB",
-      "value": 8.0,
-      "vote_count": 19923
+      "value": 8.5,
+      "vote_count": 42382
     },
-    "source_url": "https://www.themoviedb.org/movie/24"
+    "source_url": "https://www.themoviedb.org/movie/157336"
   },
   "image": {
-    "path": "images/24/b9b528a13733aadd8e21526eecf59611ab3d7de53acd27ce134ad1bb6ca73940.jpg",
+    "path": "images/157336/869c109e296bb096509d9b45be4d1539d7c3bd7222b35f55abd020a1970a386d.jpg",
     "width": 1920,
     "height": 1080,
-    "bytes": 550933,
-    "sha256": "b9b528a13733aadd8e21526eecf59611ab3d7de53acd27ce134ad1bb6ca73940"
+    "bytes": 290047,
+    "sha256": "869c109e296bb096509d9b45be4d1539d7c3bd7222b35f55abd020a1970a386d"
   }
 }

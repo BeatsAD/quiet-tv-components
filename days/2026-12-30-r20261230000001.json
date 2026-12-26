@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "revision": 20261230000001,
+  "content_date": "2026-12-30",
+  "timezone": "Asia/Shanghai",
+  "published_at": "2026-12-27T00:40:38.162939+08:00",
+  "movie": {
+    "provider": "tmdb",
+    "id": 58496,
+    "title": "永远的车神",
+    "year": 2010,
+    "overview": "影片讲述了巴西传奇车手埃尔顿·赛纳传奇的一生。一级方程式车手赛纳在其职业生涯中参加了161场大奖赛、41次冠军、65次排头位、三次一级方程式大奖赛年度总冠军，以其勇敢、智慧，奔驰在赛场上10年，创造出了不平凡的成绩，成为当代世界最优秀的赛车手，被誉为“赛车王子”……不幸的是， 1994年5月1日在圣马力诺的伊莫拉赛道上撞车身亡，年仅34岁。",
+    "summary": "影片讲述了巴西传奇车手埃尔顿·赛纳传奇的一生。",
+    "text_locale": "zh-CN",
+    "rating": {
+      "provider": "TMDB",
+      "value": 8.1,
+      "vote_count": 1285
+    },
+    "source_url": "https://www.themoviedb.org/movie/58496"
+  },
+  "image": {
+    "path": "images/58496/f4c6ffcac80da1c4d17af50853cfb58a55b49bbc8c69b471479bbbc03bb7d742.jpg",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 373758,
+    "sha256": "f4c6ffcac80da1c4d17af50853cfb58a55b49bbc8c69b471479bbbc03bb7d742"
+  }
+}
